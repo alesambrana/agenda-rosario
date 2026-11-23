@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-11-22T16:45:36.891Z",
+ "actualizado": "2026-11-23T20:40:34.041Z",
  "eventos": [
   {
-   "titulo": "Emergentes 2026 en el CEC",
+   "titulo": "Hystér?sis. Anatomía del roce",
    "inicio": "2026-11-19",
-   "fin": "2027-02-28",
-   "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
-   "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
-   "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
+   "fin": "2026-12-22",
+   "lugar": "Rosario",
+   "descripcion": "Del 22 de octubre al 22 de diciembre, a partir de las 20 h en Burana bART (Callao 1028) se presenta Hystér?sis. Anatomía del roce, exposición del artista Joan Manuel Medina. A través de un proceso manual de experimentación cromática, compone trece obras pictóricas sobre sustratos impresos en offset y lona vinílica recicladas del descarte de la industria gráfica.\n\nCon el gesto físico del dripping y el splat (salpicado), el color - fondo /figura- está delimitado por dos unidades de Pantone que contrastan fuertemente por complementariedad.La obra presenta un diálogo tenso entre el orden del…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/anatom%C3%ADa_roce_rosario.jpg.webp?itok=cygORXxL",
+   "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
    "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
-    "texto": "Entrada libre y gratuita"
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
+    "texto": "Consultar en la página oficial de la agenda municipal"
    },
    "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
+   "genero": "Música",
    "publico": "Todo público",
-   "id": "eiezbrn"
+   "id": "e16vjtlq"
   },
   {
    "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
@@ -61,7 +61,7 @@
    "fin": "2026-12-14",
    "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
    "descripcion": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que permanece, aun cuando su origen o su función hayan quedado en el olvido. \n\nLa propuesta también expresa afinidad estética con el Ruinenlust, concepto alemán que expresa la fascinación por las ruinas y los…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=kSyvBFYR",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=ZebleBIX",
    "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
    "entradas": {
     "gratis": false,
@@ -92,30 +92,12 @@
    "id": "epq9ix4"
   },
   {
-   "titulo": "Hystér?sis. Anatomía del roce",
-   "inicio": "2026-11-19",
-   "fin": "2026-12-22",
-   "lugar": "Rosario",
-   "descripcion": "Del 22 de octubre al 22 de diciembre, a partir de las 20 h en Burana bART (Callao 1028) se presenta Hystér?sis. Anatomía del roce, exposición del artista Joan Manuel Medina. A través de un proceso manual de experimentación cromática, compone trece obras pictóricas sobre sustratos impresos en offset y lona vinílica recicladas del descarte de la industria gráfica.\n\nCon el gesto físico del dripping y el splat (salpicado), el color - fondo /figura- está delimitado por dos unidades de Pantone que contrastan fuertemente por complementariedad.La obra presenta un diálogo tenso entre el orden del…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/anatom%C3%ADa_roce_rosario.jpg.webp?itok=cygORXxL",
-   "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "e16vjtlq"
-  },
-  {
    "titulo": "Nivel de Río. Instalación de Maxi Murad",
    "inicio": "2026-11-19",
    "fin": "2026-11-29",
    "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
    "descripcion": "El Museo de Arte Contemporáneo de Rosario (Bv. Oroño y el río Paraná) inaugura su programa curatorial 2026 bajo el concepto LIBREDEUDA, renovando así las propuestas de los 7 pisos expositivos. Además, se instalará en la explanada del museo la obra de Maxi Murad: Nivel de Río.\n\nSe trata de una escultura de sitio específico que reinterpreta la icónica geometría de los Silos Davis, traduciendo la escala monumental a una dimensión humana y fragmentada. Una pieza construida en hormigón blanco con inclusiones de cuarzo que se emplazará en la costa rosarina.\n\nParticipan del proceso de obra, alumnos…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/MURAD.png.webp?itok=800AlBoY",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/MURAD.png.webp?itok=DozjCoxg",
    "url": "https://www.rosario.gob.ar/inicio/nivel-de-rio.-instalacion-de-maxi-murad",
    "entradas": {
     "gratis": false,
@@ -128,12 +110,30 @@
    "id": "eem19o0"
   },
   {
+   "titulo": "Emergentes 2026 en el CEC",
+   "inicio": "2026-11-19",
+   "fin": "2027-02-28",
+   "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
+   "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
+   "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
+    "texto": "Entrada libre y gratuita"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "eiezbrn"
+  },
+  {
    "titulo": "Taller sin Orillas",
    "inicio": "2026-11-19T11:30:00-03:00",
    "fin": "2026-11-28",
    "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
    "descripcion": "Una introducción a la obra de Juan José Saer. Taller de Literatura para jóvenes y adultos (+16 años). Coordina Marcelo Costa (Texto Sentido). Cuatro encuentros: primeros relatos, la poesía y su uso en la narrativa, Saer y la zona, la presencia del elenco estable de personajes, la novelas de la dictadura y las de la llanura, obra póstuma, entre otros temas. Sábados de 10 a 11.30h. Inicia el 7 de noviembre.\n\nGratis, con cupo e inscripción previa",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Marcelo%20Octubre%20%20gestor.png.webp?itok=faNmJtfs",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Marcelo%20Octubre%20%20gestor.png.webp?itok=hlf5Ingz",
    "url": "https://www.rosario.gob.ar/inicio/taller-sin-orillas",
    "entradas": {
     "gratis": false,
@@ -151,7 +151,7 @@
    "fin": "2026-12-22",
    "lugar": "Rosario",
    "descripcion": "Se encuentra abierta la preinscripción a las Visitas Especiales, en el marco de los Circuitos Culturales +65. Las mismas constan de 4 ejes y las personas interesadas se podrán inscribir al que más les interesen. \n\nPreinscripción previa\n\nEje Arte e Historia\n\nVisita Mediada a \"La Ruta de los Azulejos\". Museo de la Ciudad Wladimir Mikielievich – Bv. Oroño 2361. Fechas: 17/11 y 24/11 a las 10 h.\nLa Casa Museo, recorriendo los gestos del tiempo. Museo Municipal de Arte Decorativo Firma y Odilio Estevez – Santa Fe 748. Fechas: 17/11, 24/11, 15/12 y 22/12 a las 10 h.\nVisita al 79° Salón Nacional y…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=InrDegFx",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=g-zLA5CV",
    "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales",
    "entradas": {
     "gratis": false,
@@ -164,48 +164,12 @@
    "id": "euvkkcn"
   },
   {
-   "titulo": "Super finde en Rosario. Ciudades que leen",
-   "inicio": "2026-11-20",
-   "fin": "2026-11-22",
-   "lugar": "Rosario",
-   "descripcion": "Del 20 al 22 de noviembre llega un fin de semana para celebrar y compartir, con propuestas para las infancias y actividades especiales para primera infancia. Tres días de cuentos, lecturas, música, juegos, experiencias sensoriales, movimiento y exploraciones para habitar el mundo con todos los sentidos. Una invitación a detenernos, jugar, escuchar y descubrir que en esos primeros años cabe un universo entero.\n\nActividades en múltiples espacios de la ciudad, con propuestas pensadas especialmente para niñas y niños de 0 a 3 años y sus familias.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/FindeMilDias.jpg.webp?itok=WX_qKDYY",
-   "url": "https://www.rosario.gob.ar/inicio/super-finde-mil-dias",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/super-finde-mil-dias",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Bebés y primera infancia",
-   "id": "e1m2spm1"
-  },
-  {
-   "titulo": "La Granja de la Infancia",
-   "inicio": "2026-11-20",
-   "fin": "2026-11-28",
-   "lugar": "La Granja de la Infancia, Rosario",
-   "descripcion": "El cuerpo en juego entre cultura y naturaleza. Un territorio de encuentro y convivencia para cultivar una poética de la calidad de vida.\n\nUn paseo en la ciudad donde llenarse de verde, correr, saltar y trepar, descubrir oficios y experiencias, pensar con las manos e imaginar lo que vendrá.\n\nUna Granja donde todo palpita, produce vida, crece y se transforma. 5 hectáreas de paisaje con lomas, senderos, cascadas, puentes, animales, casitas en los árboles. Vivero, huerta orgánica y jardín de mariposas para regar, sembrar, descubrir lombrices, ser parte de la naturaleza y sus sucesos.\n\nUn bosque…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2025-02/granja-horarios.jpg.webp?itok=acM6D45e",
-   "url": "https://www.rosario.gob.ar/inicio/la-granja-de-la-infancia-1",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/la-granja-de-la-infancia-1",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "e142hg2e"
-  },
-  {
    "titulo": "27° Feria de Librerías de Viejo de Rosario en el ECU",
    "inicio": "2026-11-20",
    "fin": "2026-11-23",
    "lugar": "Espacio Cultural Universitario, Rosario",
    "descripcion": "La 27ª edición de la Feria de Librerías de Viejo se realizará del viernes 20 al lunes 23 de noviembre en el Espacio Cultural Universitario (ECU), de San Martín 750, con entrada libre y gratuita. Una vez más, el encuentro vuelve a consolidarse como una oportunidad única para descubrir libros usados, descatalogados, además de charlas y música en vivo.\n\nEsta actividad se gestó con la idea de armar una encuentro ocasional, sin embargo, se consolidó como una de las actividades culturales de la ciudad. Desde entonces se desarrolla año tras año y reúne a los más renombrados libreros de Rosario con…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2025-11/feria_librerias_viejo.jpeg.webp?itok=h6JfLlfO",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2025-11/feria_librerias_viejo.jpeg.webp?itok=PPjafNiK",
    "url": "https://www.rosario.gob.ar/inicio/27deg-feria-de-librerias-de-viejo-de-rosario-en-el-ecu",
    "entradas": {
     "gratis": true,
@@ -223,7 +187,7 @@
    "fin": "2026-12-18",
    "lugar": "Centro Cultural Parque de España / AECI, Rosario",
    "descripcion": "El viernes 30 de octubre, de 19 a 24 hs, en el marco de la Noche de Museos Abiertos, se inaugura en el Centro Cultural Parque de España la muestra Colegas. Prácticas colectivas de tejido expandido, curada por Analía Solomonoff.\n\nEntrada gratuita. Abierta jueves, viernes y sábados, de 16 a 20 h hasta el 19/12. Reapertura del 11/02/2027 al 20/3/2027.\n\nArtistxs / artesanxs vinculados al bordado, tejido y diseño de indumentaria se encuentran en las Galerías del CCPE para construir un proyecto colaborativo, trabajando desde una perspectiva expandida y problematizando la práctica del arte textil…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Muestra%20CCPE.png.webp?itok=EBvuF1BI",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Muestra%20CCPE.png.webp?itok=hF4NXFC-",
    "url": "https://www.rosario.gob.ar/inicio/muestratalleres-colegas",
    "entradas": {
     "gratis": true,
@@ -259,7 +223,7 @@
    "fin": "2026-11-23",
    "lugar": "Galpón 11, Rosario",
    "descripcion": "Durante el fin de semana largo, disfrutá junto al río de sets de clásicos, canciones populares y temas reconocidos del rock argentino de la mano de djs locales. Los sets incluyen un paso obligado por los mejores temas de Charly García.\n\nProgramación\n\nSábado 21/11 | Ivi Palma \nDomingo 22/11 | Dj Agus Faiola\nLunes 23/11 | Dj Alegre",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/electronica.jpg.webp?itok=U7BX1Klx",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/electronica.jpg.webp?itok=lvX0Lr2R",
    "url": "https://www.rosario.gob.ar/inicio/sunset-en-el-11-djsets",
    "entradas": {
     "gratis": false,
@@ -272,30 +236,12 @@
    "id": "exy91wb"
   },
   {
-   "titulo": "Funciones de Perder el Tiempo",
-   "inicio": "2026-11-21",
-   "fin": "2026-11-22",
-   "lugar": "Cultural Fontanarrosa, Rosario",
-   "descripcion": "El sábado 21 y domingo 22 de noviembre, a las 20 h en el Tercer Piso del Cultural Fontanarrosa (San Martín 1080) se presenta Perder el Tiempo. La obra es el resultado del laboratorio intensivo de creación escénica que explora dimensiones y dispositivos de ficción como el amor, el trabajo y el tiempo.\n\nEn tiempos de desorientación, de turbulencia intelectual, emerge una necesidad de delimitar un campo en el que el juego sea un ordenamiento, un tiempo común para el despliegue de potencias aisladas. Establecer un marco para que el desarrollo de una emoción referida a un tema en especial se…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/perder%20el%20tiempo-400x430.png.webp?itok=dZ41cXar",
-   "url": "https://www.rosario.gob.ar/inicio/funciones-de-perder-el-tiempo",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/funciones-de-perder-el-tiempo",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Teatro",
-   "publico": "Todo público",
-   "id": "e1n810i2"
-  },
-  {
    "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
    "inicio": "2026-11-21",
    "fin": "2027-04-04",
    "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
    "descripcion": "La Ruta de los Azulejos. Historia, artes y oficios de la ciudad es la nueva producción del Museo de la Ciudad, que invita a recorrer la historia de Rosario a través de sus azulejos, entendidos no solo como elementos decorativos sino como huellas de identidad urbana. Nacidos de la arcilla y el fuego los azulejos han sido históricamente mucho más que un recurso constructivo: son la unidad mínima en donde converge el arte, la técnica y la vida cotidiana. Como testigos silenciosos, estas piezas de cerámica vidriada desperdigadas en la trama de la ciudad, custodian el paso del tiempo y nos…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=0YCyIyNB",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=3YrDwQXy",
    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad",
    "entradas": {
     "gratis": false,
@@ -308,76 +254,58 @@
    "id": "evsj40r"
   },
   {
-   "titulo": "Tango en Calle",
-   "inicio": "2026-11-22",
-   "fin": "2026-11-29",
-   "lugar": "Centro Cultural La Casa del Tango, Rosario",
-   "descripcion": "Tango en Calle es una propuesta del Centro Cultural La Casa del Tango (Arturo Illia 1750) que suma su espacio, musicalización y números artísticos al espacio público de Calle Recreativa cada domingo, de 10 a 12 h. Una posta tanguera que promueve la música ciudadana para toda la familia, invita juegos al paso, radio en vivo y espectáculos en calle.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2024-04/10.jpg.webp?itok=2AlS4nkA",
-   "url": "https://www.rosario.gob.ar/inicio/tango-en-calle",
+   "titulo": "Talleres de teatro Patatús en Felipa, la casa del fondo",
+   "inicio": "2026-11-23",
+   "fin": "2026-11-30",
+   "lugar": "Rosario",
+   "descripcion": "Los días lunes 9, 16 y 23 de febrero, y durante el resto del año hasta el 30 de noviembre, siempre los lunes, de 19 a 21 hs, se dictan los talleres de teatro Patatús en La Felipa. Coordina: Silvina Santos Cotonat. Destinado a jóvenes y adultos mayores de 16 años, sin límite de edad.\n\nTaller de verano $45.000. Taller anual $50.000. Clase $15.000. Más info e inscripción: 341-7414959 / @silvisantoscotonat\n\nEncuentros presenciales, semanales, de dos horas de duración, en un ambiente respetuoso, contemplando los tiempos y necesidades de cada participante del taller. Es por eso que este puede ser…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Patatus.png.webp?itok=0JqIwCiM",
+   "url": "https://www.rosario.gob.ar/inicio/talleres-de-teatro-patatus-en-felipa-la-casa-del-fondo",
    "entradas": {
     "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/tango-en-calle",
+    "url": "https://www.rosario.gob.ar/inicio/talleres-de-teatro-patatus-en-felipa-la-casa-del-fondo",
     "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Teatro",
+   "publico": "Adultos (+18)",
+   "id": "ecb6pwo"
+  },
+  {
+   "titulo": "Muestra y cierre de talleres en el Alem",
+   "inicio": "2026-11-23T17:00:00-03:00",
+   "fin": "",
+   "lugar": "Centro Cultural Parque Alem, Rosario",
+   "descripcion": "El Centro Cultural Parque Alem invita a celebrar el cierre de talleres con una gran peña folklórica.\n\nEste lunes 23 de noviembre a partir de las 17 horas, el Centro Cultural Parque Alem abrirá sus puertas para compartir una tarde de feriado muy especial con encuentro, música, danza y tradición, en el marco de la muestra y cierre de talleres.\n\nLa jornada propone celebrar todo lo aprendido y compartido durante el año a través de una actividad abierta a toda la comunidad, donde la cultura popular y las expresiones folklóricas serán las grandes protagonistas.\n\nDurante la tarde se realizará una…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2024-04/folclore_0.jpeg.webp?itok=RifeYWXr",
+   "url": "https://www.rosario.gob.ar/inicio/muestra-y-cierre-de-talleres-en-el-alem",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/muestra-y-cierre-de-talleres-en-el-alem",
+    "texto": "Entrada libre y gratuita"
    },
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Música",
    "publico": "Familiar",
-   "id": "ebbadww"
+   "id": "eoenny0"
   },
   {
-   "titulo": "Teatro en La Orilla Infinita: Navidad Made In Argentina",
-   "inicio": "2026-11-22",
-   "fin": "2026-11-29",
-   "lugar": "Rosario",
-   "descripcion": "Los domingos 8, 15, 22 y 29 de noviembre, a las 16 h en La Orilla Infinita (Colón 2148) se presenta Navidad Made In Argentina, una aventura para toda la familia que invita a anticipar las fiestas y mirar cómo celebramos la Navidad en nuestro país. \n\nEntradas a la venta\n\nSinopsis\nEn la Sucursal Argentina de Papá Noel, tres duendes deberán encontrar un regalo perdido y entregarlo antes de que llegue la Navidad. A lo largo de esta caótica misión, descubrirán que el regalo más importante no se fabrica: se comparte.\n\nCon humor y una mirada cercana, la obra invita a reflexionar sobre nuestras…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/teatro_rosario_navidad.jpg.webp?itok=LoHRhI-r",
-   "url": "https://www.rosario.gob.ar/inicio/teatro-en-la-orilla-infinita-navidad-made-argentina",
+   "titulo": "Taller de actuación Cuerpos Crudos en Sala Tandava",
+   "inicio": "2026-11-23T20:30:00-03:00",
+   "fin": "2026-12-14",
+   "lugar": "Sala Tandava, Rosario",
+   "descripcion": "Desde el lunes 2 de marzo hasta el lunes 14 de diciembre, (todos los lunes de 18:30 a 20:30 hs), se llevará adelante el taller de actuación Cuerpos Crudos ( anual adultos 2025), coordinado por María Eugenia Ledesma y Gustavo Maffei, en Sala Tandava.\n\nCosto del taller: $40.000\n\nEl cuerpo es un acontecimiento. Sucede todo el tiempo. Piensa. Se organiza. Actúa. También falla. Se propone activar procedimientos que estimulen el imaginario físico-expresivo. Descubrir habilidades, signos compositivos, para generar lenguajes escénicos posibles. Construir la escena a partir de indagar sobre las…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Cuerpos%20Crudos.png.webp?itok=Q2u0p1Vd",
+   "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
    "entradas": {
     "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/teatro-en-la-orilla-infinita-navidad-made-argentina",
+    "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
     "texto": "Consultar en la página oficial de la agenda municipal"
    },
    "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "e1q3cy39"
-  },
-  {
-   "titulo": "Mediación de lectura en La Isla de los Inventos",
-   "inicio": "2026-11-22T11:00:00-03:00",
-   "fin": "",
-   "lugar": "La Isla de los Inventos, Rosario",
-   "descripcion": "Como parte del Finde Mil Días, una invitación a compartir un momento mágico entre historias y palabras en la galería de La Isla de los Inventos. \n\nUn encuentro especial de mediación de lectura junto a Mónica Colomer, para acercar a las infancias al universo de los libros y despertar su imaginación. \n\nEsta actividad forma parte del Plan Mil65 para disfrutar entre chicos y grandes!",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/a_lectura.jpg.webp?itok=gJOOgDee",
-   "url": "https://www.rosario.gob.ar/inicio/mediacion-de-lectura-en-la-isla-de-los-inventos",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/mediacion-de-lectura-en-la-isla-de-los-inventos",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "eo3twdz"
-  },
-  {
-   "titulo": "Festival en el Complejo Astronómico",
-   "inicio": "2026-11-22T17:00:00-03:00",
-   "fin": "",
-   "lugar": "Complejo Astronómico Municipal, Rosario",
-   "descripcion": "El domingo 22, de 17 a 20h, nos encontramos en el Complejo Astronómico Municipal para compartir una tarde entre lecturas, descubrimientos y experiencias para explorar con todos los sentidos.\n\nPropuestas gratuitas para primera infancia, infancias y sus familias, donde mirar, escuchar, tocar, leer y descubrir se convierten en formas de encontrarnos.\n\nPropuestas:\nLa guarida de los sentidos\nUna propuesta interactiva para bebés de 0 a 3 años y sus familias. Nos encontraremos con guaridas, lugares donde se producen instantes, donde encontraremos sonidos, texturas y olores. Espacios donde los bebés…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/FestivalCAM_0.png.webp?itok=lHqWEa9K",
-   "url": "https://www.rosario.gob.ar/inicio/festival-en-el-complejo-astronomico",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/festival-en-el-complejo-astronomico",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Bebés y primera infancia",
-   "id": "eu00sdi"
+   "genero": "Teatro",
+   "publico": "Adultos (+18)",
+   "id": "e335x1u"
   },
   {
    "titulo": "Inauguración de la muestra \"Parte de la religión\"",
@@ -403,7 +331,7 @@
    "fin": "2026-11-29",
    "lugar": "Rosario",
    "descripcion": "Este año vuelve una nueva edición del Festival Fontanarrosa, una oportunidad para conmemorar el aniversario del nacimiento de uno de los hijos más ilustres de Rosario y celebrar el legado de quien, con su arte, supo marcar a varias generaciones.\n\nEl festival, organizado por la Municipalidad de Rosario, tendrá durante cinco días distintas actividades culturales en homenaje al escritor y humorista rosarino. La primera edición se realizó en 2024, cuando más de 30.000 personas participaron de las propuestas y Joan Manuel Serrat fue el invitado especial.\n\nDe este modo, del 25 al 29 de noviembre,…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Festival%20Fontanarrosa.png.webp?itok=1d5xKCWI",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Festival%20Fontanarrosa.png.webp?itok=FzKWsgrg",
    "url": "https://www.rosario.gob.ar/inicio/festival-fontanarrosa-1",
    "entradas": {
     "gratis": false,
@@ -421,7 +349,7 @@
    "fin": "",
    "lugar": "Rosario",
    "descripcion": "Los días martes 17 y miércoles 25 de noviembre, a las 18:30 h, se realizarán las Muestras de Fin de Año 2026 de la Banda Villa Hortensia en el Auditorio del Centro Municipal Distrito Norte “Villa Hortensia” (Warnes 1917), en el marco del programa Territorios Musicales de la Municipalidad de Rosario.\n\nLa propuesta invita a la comunidad a disfrutar de dos encuentros musicales en los que las y los estudiantes de la Banda Villa Hortensia compartirán los conocimientos, aprendizajes y experiencias desarrollados a lo largo del año.\n\nLas presentaciones estarán organizadas en dos jornadas. El martes…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/J%C3%B3venes%20m%C3%BAsicos%20frente%20al%20palacio%20neocl%C3%A1sico%20%281%29.png.webp?itok=9ZpUEY16",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/J%C3%B3venes%20m%C3%BAsicos%20frente%20al%20palacio%20neocl%C3%A1sico%20%281%29.png.webp?itok=GHMzY09o",
    "url": "https://www.rosario.gob.ar/inicio/muestras-de-fin-de-ano-2026-banda-villa-hortensia",
    "entradas": {
     "gratis": true,
@@ -457,7 +385,7 @@
    "fin": "2026-11-29",
    "lugar": "Cultural Fontanarrosa, Rosario",
    "descripcion": "En el marco de la realización del Festival Fontanarrosa podrá visitarse Negro Pasión, una exposición que recorrerá la vida del Negro, con eje en sus libros y pasiones.\n\nUn viaje íntimo por el multiverso infinito del escritor con más de 50 fotografías e ilustraciones, acompañadas por sus cuadernos escolares (donde los dibujos en los márgenes combaten con las ecuaciones matemáticas), libretas de ideas (con los gérmenes de sus historias), originales de sus cuentos y objetos personales.\n\nLa muestra tendrá lugar en el Entrepiso del Cultural Fontanarrosa. La investigación y curaduría está a cargo…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/negro%20con%20perro.jpeg.webp?itok=BDuGiOkS",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/negro%20con%20perro.jpeg.webp?itok=bJhcLCth",
    "url": "https://www.rosario.gob.ar/inicio/negro-pasion-inspiraciones-e-influencias",
    "entradas": {
     "gratis": true,
@@ -475,7 +403,7 @@
    "fin": "",
    "lugar": "Cultural Fontanarrosa, Rosario",
    "descripcion": "El jueves 26 de noviembre a las 21 h se realizará la primer noche del Festival Fontanarrosa en la expalanada del Cultural, con entrada gratuita.\n\nAndy Chango, Tomás Quintín Palma y Juan Nemirovsky se reúnen para investigar un fenómeno que la ciencia todavía no pudo explicar: ¿por qué hay palabras que nos hacen reír? ¿Qué tiene una palabra que no tiene otra? ¿Es el sonido, el significado, la cantidad de sílabas o algo que se nos rompe en la cabeza cuando la escuchamos? ¿Por qué mondongo es más graciosa que hígado? ¿Por qué decir cucurucho provoca algo que no provoca decir recipiente? Una…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/andy%201.png.webp?itok=tJdn3y-P",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/andy%201.png.webp?itok=A8AunKVL",
    "url": "https://www.rosario.gob.ar/inicio/clinica-de-palabras-graciosas",
    "entradas": {
     "gratis": true,
@@ -493,7 +421,7 @@
    "fin": "",
    "lugar": "Cultural Fontanarrosa, Rosario",
    "descripcion": "El viernes 27 de noviembre a las 21 h en la explanada Dalia Gutmann presenta Menjunje, confesiones de una comedianta en el marco del Festival Fontanarrosa, con entrada gratuita.\n\nComo su nombre lo indica, menjunje es una mezcla de cosas. Por un lado, expone los motivos que llevan a una persona a querer dedicarse a la comedia y la forma en que acontece el encuentro con la vocación. Por el otro, Dalia abre su mundo y comparte material audiovisual de sus primeros shows: monólogos que el tiempo volvió obsoletos, y otros que tal vez hoy serían cancelables. \n\nTambién muestra sus procesos…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/gutmann%20menjunje.jpeg.webp?itok=2zrIkXUc",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/gutmann%20menjunje.jpeg.webp?itok=CQhgekAT",
    "url": "https://www.rosario.gob.ar/inicio/dalia-gutmann-presenta-menjunje",
    "entradas": {
     "gratis": true,
@@ -511,7 +439,7 @@
    "fin": "2026-11-29",
    "lugar": "Complejo Astronómico Municipal, Rosario",
    "descripcion": "El próximo sábado 28, inaugura la muestra de dibujos, pinturas, collages del Colectivo de Arte Dorado Ciprés, de Casa del Paraná, en el Complejo Astronómico Municipal.\nExposición anual que prioriza las emociones sobre la representación de la realidad.\n\nInauguración 28 de noviembre de 18 a 21 h. \n\nDomingo 29, de 11 a 18 h.\n\nHall Edificio Observatorio. Complejo Astronómico Municipal.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-11%20at%2012.28.48%20%282%29.jpeg.webp?itok=F_RCzZe9",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-11%20at%2012.28.48%20%282%29.jpeg.webp?itok=jO8iwcYe",
    "url": "https://www.rosario.gob.ar/inicio/por-ese-palpitar.-exposicion-del-colectivo-de-arte-dorado-cipres-casa-del-parana-en-el-cam",
    "entradas": {
     "gratis": false,
