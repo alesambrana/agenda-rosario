@@ -1,49 +1,13 @@
 {
- "actualizado": "2026-11-29T17:15:39.665Z",
+ "actualizado": "2026-11-30T21:44:49.866Z",
  "eventos": [
-  {
-   "titulo": "Festival Fontanarrosa",
-   "inicio": "2026-11-28",
-   "fin": "2026-11-29",
-   "lugar": "Rosario",
-   "descripcion": "Este año vuelve una nueva edición del Festival Fontanarrosa, una oportunidad para conmemorar el aniversario del nacimiento de uno de los hijos más ilustres de Rosario y celebrar el legado de quien, con su arte, supo marcar a varias generaciones.\n\nEl festival, organizado por la Municipalidad de Rosario, tendrá durante cinco días distintas actividades culturales en homenaje al escritor y humorista rosarino. La primera edición se realizó en 2024, cuando más de 30.000 personas participaron de las propuestas y Joan Manuel Serrat fue el invitado especial.\n\nDe este modo, del 25 al 29 de noviembre,…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Festival%20Fontanarrosa.png.webp?itok=FzKWsgrg",
-   "url": "https://www.rosario.gob.ar/inicio/festival-fontanarrosa-1",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/festival-fontanarrosa-1",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Teatro",
-   "publico": "Todo público",
-   "id": "ee7qduz"
-  },
-  {
-   "titulo": "Primavera en el Tríptico de la Infancia",
-   "inicio": "2026-11-28",
-   "fin": "2026-11-29",
-   "lugar": "Rosario",
-   "descripcion": "La Granja de la Infancia, el Jardín de los Niños y La Isla de los Inventos nos esperan con sus propuestas para todas las edades, bajo el cielo y bajo techo, con lluvia y con sol.\n\nTres espacios públicos para el juego y la convivencia que materializan un nuevo modo de pensar la ciudad desde la infancia hacia toda la ciudadanía. \n\nY muchas maneras de estar juntos, entre chicos y grandes.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-09/a-triptico.jpg.webp?itok=BCTLsiYQ",
-   "url": "https://www.rosario.gob.ar/inicio/primavera-en-el-triptico-de-la-infancia",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/primavera-en-el-triptico-de-la-infancia",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "e7lbrwh"
-  },
   {
    "titulo": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
    "inicio": "2026-11-28",
    "fin": "2027-04-02",
    "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
    "descripcion": "El 79 Salón Nacional de Rosario ya se puede visitar en el macro.\n\nCon 30 propuestas seleccionadas entre más de 1.400 proyectos de artistas de todo el país, esta edición reúne una diversidad de lenguajes, disciplinas y perspectivas que dan cuenta de la vitalidad de la escena artística contemporánea.\n\nOrganizado por la Municipalidad de Rosario, el Salón celebra diez años consecutivos con el Museo de arte contemporáneo de Rosario como sede oficial. Es uno de los certámenes más importantes del país y, desde 1995, el primero en abrir su convocatoria sin distinción de disciplinas. Una iniciativa…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=7Cs75Lij",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=tlsz4Ofi",
    "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos",
    "entradas": {
     "gratis": false,
@@ -54,60 +18,6 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "e1wj9kpi"
-  },
-  {
-   "titulo": "Primavera en La Granja de la Infancia",
-   "inicio": "2026-11-28",
-   "fin": "2026-11-29",
-   "lugar": "La Granja de la Infancia, Rosario",
-   "descripcion": "Un territorio de encuentro entre cultura y naturaleza, donde todo palpita, produce vida, crece, se transforma. Un paseo en la ciudad donde sentir el terreno, llenarse de verde, correr, saltar, trepar, también amasar, tejer, moldear y explorar, hacer nacer el paisaje y jugar para seguir jugando.\n\nJunto a El Jardín de los Niños y La Isla de los inventos, integra el proyecto Tríptico de la Infancia.\n\nEntrada general: $1.000 y menores de 4 años gratis. \n\nPara visitas de grupos educativos, reservar turno llamando de lunes a viernes de 9 a 15 hs. al teléfono 341 5 790221.\n\nMás información en…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-09/a-granja.jpg.webp?itok=z7AnNjMa",
-   "url": "https://www.rosario.gob.ar/inicio/primavera-en-la-granja-de-la-infancia",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/primavera-en-la-granja-de-la-infancia",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "ewh3j7g"
-  },
-  {
-   "titulo": "Primavera en El Jardín de los Niños",
-   "inicio": "2026-11-28",
-   "fin": "2026-11-29",
-   "lugar": "El Jardín de los Niños, Rosario",
-   "descripcion": "Un parque como homenaje a la imaginación y a la creación. Un paseo con estallidos de color, espacios de belleza y juegos que desafían los sentidos. Un recorrido por las grandes preguntas de la humanidad y las vanguardias artísticas del siglo XX. Aventuras, misterios, construcciones y poesía. \n\nJunto a La Granja de la Infancia y La Isla de los Inventos, integra el proyecto Tríptico de la Infancia.\n\nEntrada general: $1.000 y menores de 4 años gratis. \n\nPara visitas de grupos educativos, reservar turno llamando de lunes a viernes de 9 a 15 hs. al teléfono 341 5 789088.\n\nMás información en…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-09/a-jardin.jpg.webp?itok=x3tueoej",
-   "url": "https://www.rosario.gob.ar/inicio/primavera-en-el-jardin-de-los-ninos",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/primavera-en-el-jardin-de-los-ninos",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "e1a06at6"
-  },
-  {
-   "titulo": "Primavera en La Isla de los Inventos",
-   "inicio": "2026-11-28",
-   "fin": "2026-11-29",
-   "lugar": "La Isla de los Inventos, Rosario",
-   "descripcion": "Un lugar para investigar, explorar y aprender. Un espacio en el cruce entre las ciencias, las artes y la tecnología a través de diseños, medios y formatos. Un punto de encuentro entre chicos y grandes. Una antigua estación de trenes convertida en juego y movimiento.\n\nJunto a La Granja de la Infancia y El Jardín de los Niños, integra el proyecto Tríptico de la Infancia.\n\nEntrada general: $1.000 y menores de 4 años gratis. \n\nPara visitas de grupos educativos, reservar turno llamando de lunes a viernes de 9 a 15 h al teléfono 3415789115\n\nMás información: Instagram / Facebook.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-09/a-isla.jpg.webp?itok=Mt2n0n-j",
-   "url": "https://www.rosario.gob.ar/inicio/primavera-en-la-isla-de-los-inventos",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/primavera-en-la-isla-de-los-inventos",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "ex1fiuu"
   },
   {
    "titulo": "Emergentes 2026 en el CEC",
@@ -128,42 +38,6 @@
    "id": "eiezbsh"
   },
   {
-   "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
-   "inicio": "2026-11-28",
-   "fin": "2027-01-31",
-   "lugar": "Museo de la Memoria, Rosario",
-   "descripcion": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se inaugura 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. \n\nOrganizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario colectivo, desde las primeras denuncias hasta la ampliación contemporánea de las agendas de memoria, verdad y justicia. \n\nUna retrospectiva de los 24 de marzo en Rosario.\n\nLa muestra podrá…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=MlhFYMf7",
-   "url": "https://www.rosario.gob.ar/inicio/50-veinticuatros.-sentidos-y-recorridos-de-las-marchas-por-memoria-verdad-y-justicia",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/50-veinticuatros.-sentidos-y-recorridos-de-las-marchas-por-memoria-verdad-y-justicia",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "emlge64"
-  },
-  {
-   "titulo": "Muestra Huellas de lo humano",
-   "inicio": "2026-11-28",
-   "fin": "2026-12-14",
-   "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
-   "descripcion": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que permanece, aun cuando su origen o su función hayan quedado en el olvido. \n\nLa propuesta también expresa afinidad estética con el Ruinenlust, concepto alemán que expresa la fascinación por las ruinas y los…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=ZebleBIX",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "etu3lck"
-  },
-  {
    "titulo": "Hystér?sis. Anatomía del roce",
    "inicio": "2026-11-28",
    "fin": "2026-12-22",
@@ -182,12 +56,30 @@
    "id": "e16vjtmk"
   },
   {
+   "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
+   "inicio": "2026-11-28",
+   "fin": "2027-01-31",
+   "lugar": "Museo de la Memoria, Rosario",
+   "descripcion": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se inaugura 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. \n\nOrganizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario colectivo, desde las primeras denuncias hasta la ampliación contemporánea de las agendas de memoria, verdad y justicia. \n\nUna retrospectiva de los 24 de marzo en Rosario.\n\nLa muestra podrá…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=hwmF0cI3",
+   "url": "https://www.rosario.gob.ar/inicio/50-veinticuatros.-sentidos-y-recorridos-de-las-marchas-por-memoria-verdad-y-justicia",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/50-veinticuatros.-sentidos-y-recorridos-de-las-marchas-por-memoria-verdad-y-justicia",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "emlge64"
+  },
+  {
    "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
    "inicio": "2026-11-28",
    "fin": "2027-04-04",
    "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
    "descripcion": "La Ruta de los Azulejos. Historia, artes y oficios de la ciudad es la nueva producción del Museo de la Ciudad, que invita a recorrer la historia de Rosario a través de sus azulejos, entendidos no solo como elementos decorativos sino como huellas de identidad urbana. Nacidos de la arcilla y el fuego los azulejos han sido históricamente mucho más que un recurso constructivo: son la unidad mínima en donde converge el arte, la técnica y la vida cotidiana. Como testigos silenciosos, estas piezas de cerámica vidriada desperdigadas en la trama de la ciudad, custodian el paso del tiempo y nos…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=3YrDwQXy",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=0YCyIyNB",
    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad",
    "entradas": {
     "gratis": false,
@@ -198,24 +90,6 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "evsj40y"
-  },
-  {
-   "titulo": "Negro Pasión + Inspiraciones e influencias",
-   "inicio": "2026-11-28T14:00:00-03:00",
-   "fin": "2026-11-29",
-   "lugar": "Cultural Fontanarrosa, Rosario",
-   "descripcion": "En el marco de la realización del Festival Fontanarrosa podrá visitarse Negro Pasión, una exposición que recorrerá la vida del Negro, con eje en sus libros y pasiones.\n\nUn viaje íntimo por el multiverso infinito del escritor con más de 50 fotografías e ilustraciones, acompañadas por sus cuadernos escolares (donde los dibujos en los márgenes combaten con las ecuaciones matemáticas), libretas de ideas (con los gérmenes de sus historias), originales de sus cuentos y objetos personales.\n\nLa muestra tendrá lugar en el Entrepiso del Cultural Fontanarrosa. La investigación y curaduría está a cargo…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/negro%20con%20perro.jpeg.webp?itok=bJhcLCth",
-   "url": "https://www.rosario.gob.ar/inicio/negro-pasion-inspiraciones-e-influencias",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/negro-pasion-inspiraciones-e-influencias",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "e1ogk4m8"
   },
   {
    "titulo": "Circuitos Culturales +65: visitas especiales",
@@ -236,94 +110,40 @@
    "id": "euvkkdh"
   },
   {
-   "titulo": "Tango en Calle",
-   "inicio": "2026-11-29",
-   "fin": "",
-   "lugar": "Centro Cultural La Casa del Tango, Rosario",
-   "descripcion": "Tango en Calle es una propuesta del Centro Cultural La Casa del Tango (Arturo Illia 1750) que suma su espacio, musicalización y números artísticos al espacio público de Calle Recreativa cada domingo, de 10 a 12 h. Una posta tanguera que promueve la música ciudadana para toda la familia, invita juegos al paso, radio en vivo y espectáculos en calle.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2024-04/10.jpg.webp?itok=LmgpAS4Q",
-   "url": "https://www.rosario.gob.ar/inicio/tango-en-calle",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/tango-en-calle",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Familiar",
-   "id": "ebbadx3"
-  },
-  {
-   "titulo": "Teatro en La Orilla Infinita: Navidad Made In Argentina",
-   "inicio": "2026-11-29",
+   "titulo": "Talleres de teatro Patatús en Felipa, la casa del fondo",
+   "inicio": "2026-11-30",
    "fin": "",
    "lugar": "Rosario",
-   "descripcion": "Los domingos 8, 15, 22 y 29 de noviembre, a las 16 h en La Orilla Infinita (Colón 2148) se presenta Navidad Made In Argentina, una aventura para toda la familia que invita a anticipar las fiestas y mirar cómo celebramos la Navidad en nuestro país. \n\nEntradas a la venta\n\nSinopsis\nEn la Sucursal Argentina de Papá Noel, tres duendes deberán encontrar un regalo perdido y entregarlo antes de que llegue la Navidad. A lo largo de esta caótica misión, descubrirán que el regalo más importante no se fabrica: se comparte.\n\nCon humor y una mirada cercana, la obra invita a reflexionar sobre nuestras…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/teatro_rosario_navidad.jpg.webp?itok=LoHRhI-r",
-   "url": "https://www.rosario.gob.ar/inicio/teatro-en-la-orilla-infinita-navidad-made-argentina",
+   "descripcion": "Los días lunes 9, 16 y 23 de febrero, y durante el resto del año hasta el 30 de noviembre, siempre los lunes, de 19 a 21 hs, se dictan los talleres de teatro Patatús en La Felipa. Coordina: Silvina Santos Cotonat. Destinado a jóvenes y adultos mayores de 16 años, sin límite de edad.\n\nTaller de verano $45.000. Taller anual $50.000. Clase $15.000. Más info e inscripción: 341-7414959 / @silvisantoscotonat\n\nEncuentros presenciales, semanales, de dos horas de duración, en un ambiente respetuoso, contemplando los tiempos y necesidades de cada participante del taller. Es por eso que este puede ser…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Patatus.png.webp?itok=0JqIwCiM",
+   "url": "https://www.rosario.gob.ar/inicio/talleres-de-teatro-patatus-en-felipa-la-casa-del-fondo",
    "entradas": {
     "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/teatro-en-la-orilla-infinita-navidad-made-argentina",
+    "url": "https://www.rosario.gob.ar/inicio/talleres-de-teatro-patatus-en-felipa-la-casa-del-fondo",
     "texto": "Consultar en la página oficial de la agenda municipal"
    },
    "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "e1q3cy3g"
+   "genero": "Teatro",
+   "publico": "Adultos (+18)",
+   "id": "ecb6pxg"
   },
   {
-   "titulo": "Lo Lumvrise + Cine Negro",
-   "inicio": "2026-11-29T20:00:00-03:00",
-   "fin": "",
-   "lugar": "Cultural Fontanarrosa, Rosario",
-   "descripcion": "El domingo 29 de noviembre, Lo Lumvrise serán los encargados de cerrar el Festival Roberto Fontanarrosa, con todo el humor y el sello artístico que los convirtió en uno de los grupos humorísticos más reconocidos de Rosario y de todo el país.\n\nDespués de más de 27 años de trayectoria, el grupo integrado por Hernan el Negro Cigno, Damian Pelu Taborda y Pablo Pachi Fontana, llegará con un espectáculo que recorrerá su extensa historia, combinando sus sketches más clásicos y queridos por el público con nuevas propuestas humorísticas.\n\nSerá una oportunidad especial para disfrutar de sus…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-12%20at%204.58.34%20PM.jpeg.webp?itok=2LIJ6gKk",
-   "url": "https://www.rosario.gob.ar/inicio/lo-lumvrise-cine-negro",
+   "titulo": "Muestra Huellas de lo humano",
+   "inicio": "2026-11-30",
+   "fin": "2026-12-14",
+   "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
+   "descripcion": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que permanece, aun cuando su origen o su función hayan quedado en el olvido. \n\nLa propuesta también expresa afinidad estética con el Ruinenlust, concepto alemán que expresa la fascinación por las ruinas y los…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=kSyvBFYR",
+   "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
    "entradas": {
     "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/lo-lumvrise-cine-negro",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Cine",
-   "publico": "Todo público",
-   "id": "e1fj065z"
-  },
-  {
-   "titulo": "Muestra “El paisaje en filigrana de papel”",
-   "inicio": "2026-11-30",
-   "fin": "",
-   "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
-   "descripcion": "El Distrito Centro Antonio Berni invita a recorrer una muestra colectiva que reúne las producciones de las alumnas del taller de filigrana de la Academia Filigrana Rosario, a cargo de la artista y docente Patricia Di Vincenzo.\n\nLa exposición invita a descubrir las posibilidades expresivas de esta técnica, que transforma el papel en paisajes y composiciones capaces de evocar aquello que nos identifica y nos representa. Las obras de las alumnas reúnen diversas miradas, sensibilidades y búsquedas creativas, y ponen en valor el aprendizaje compartido y la experiencia artística colectiva.\n\nLa…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/imagen_900x600_0.jpg.webp?itok=ve9Wg1P_",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-el-paisaje-en-filigrana-de-papel",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-el-paisaje-en-filigrana-de-papel",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "epq9iyl"
-  },
-  {
-   "titulo": "Muestra \"Insieme: el arte que nos une con Italia\"",
-   "inicio": "2026-11-30",
-   "fin": "",
-   "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
-   "descripcion": "El Centro Municipal de Distrito Centro “Antonio Berni” invita a recorrer la muestra colectiva “Insieme: El arte que nos une con Italia”, que podrá visitarse de lunes a viernes, de 8 a 18 h, hasta el 30 de noviembre.\n\nEn el marco de la 42.ª edición del Encuentro y Fiesta Nacional de Colectividades, la exposición es impulsada por FE.DI.L.C.IT. (Federación para la Difusión de la Lengua y Cultura Italianas de la Circunscripción Consular de Italia de Rosario), una entidad que nuclea y representa a asociaciones dedicadas a promover la lengua y la cultura italiana. A través del trabajo conjunto con…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/insieme_900x600.jpg.webp?itok=P1d9352j",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-insieme-el-arte-que-nos-une-con-italia",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-insieme-el-arte-que-nos-une-con-italia",
+    "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
     "texto": "Consultar en la página oficial de la agenda municipal"
    },
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "egt4l0r"
+   "id": "etu3ld7"
   },
   {
    "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
@@ -331,7 +151,7 @@
    "fin": "2027-02-05",
    "lugar": "Biblioteca Argentina Dr. Juan Álvarez, Rosario",
    "descripcion": "En el hall de la planta baja de la Biblioteca Argentina Dr. Juan Álvarez se encuentra exhibida la muestra “Balcarce 681” para vivir la experiencia de recorrer la historia de una serie de fotografías inéditas tomadas al músico Rodolfo (Fito) Páez por el fotógrafo Alejandro Lamas y publicadas en el n.° 10 de la revista “Risario” en marzo de 1983. Las fotos fueron captadas en su casa, ubicada en esa dirección en Rosario. Con entrada libre y gratuita.\n\nLa muestra se compone de fotografías en blanco y negro de película de rollo captadas por el fotógrafo Alejandro Lamas. En su mayoría fueron…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=r1aK6Lvc",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=A--OleRH",
    "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
    "entradas": {
     "gratis": true,
@@ -344,12 +164,30 @@
    "id": "e1h90knz"
   },
   {
+   "titulo": "Taller de actuación Cuerpos Crudos en Sala Tandava",
+   "inicio": "2026-11-30T20:30:00-03:00",
+   "fin": "2026-12-14",
+   "lugar": "Sala Tandava, Rosario",
+   "descripcion": "Desde el lunes 2 de marzo hasta el lunes 14 de diciembre, (todos los lunes de 18:30 a 20:30 hs), se llevará adelante el taller de actuación Cuerpos Crudos ( anual adultos 2025), coordinado por María Eugenia Ledesma y Gustavo Maffei, en Sala Tandava.\n\nCosto del taller: $40.000\n\nEl cuerpo es un acontecimiento. Sucede todo el tiempo. Piensa. Se organiza. Actúa. También falla. Se propone activar procedimientos que estimulen el imaginario físico-expresivo. Descubrir habilidades, signos compositivos, para generar lenguajes escénicos posibles. Construir la escena a partir de indagar sobre las…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Cuerpos%20Crudos.png.webp?itok=Q2u0p1Vd",
+   "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Teatro",
+   "publico": "Adultos (+18)",
+   "id": "e335x2m"
+  },
+  {
    "titulo": "Muestra \"Parte de la religión\"",
    "inicio": "2026-12-02",
    "fin": "2026-12-23",
    "lugar": "Secretaría de Cultura y Educación, Rosario",
    "descripcion": "La Secretaría de Cultura y Educación invita a \"Parte de la religión\", una muestra de la artista visual María Cravero, que propone un recorrido ilustrado por la vida y la trayectoria de Charly García. La misma puede visitarse de lunes a viernes de 7 a 19 h hasta el 29 de diciembre.\n\nA través de ilustraciones realizadas con marcadores y herramientas digitales, Cravero retrata al músico en sus distintas épocas, recuperando sus looks, gestos, expresiones y momentos emblemáticos. La muestra también reúne ilustraciones de Rosario realizadas con marcadores, incorporando un homenaje a la ciudad que…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=lHrGVrEJ",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=XXG6DEs6",
    "url": "https://www.rosario.gob.ar/inicio/muestra-parte-de-la-religion",
    "entradas": {
     "gratis": false,
@@ -416,12 +254,30 @@
    "id": "e1ged2gs"
   },
   {
+   "titulo": "Funciones y proyecciones fulldome en la Sala Planetario",
+   "inicio": "2026-12-05T17:00:00-03:00",
+   "fin": "2026-12-19",
+   "lugar": "Complejo Astronómico Municipal, Rosario",
+   "descripcion": "Programación diciembreSábados y domingos de diciembre (hasta el 20 de diciembre) + feriados 7 y 8 diciembre - 17 y 18 h\n\n17:00 h | El cielo de tu patio \n\n\"¿Por qué la Luna cambia de forma?\", \"¿Dónde está la Osa Mayor?\", \"¿Esa luz que se mueve es un plato volador?\" Conocé a Camilo, un niño curioso que, con la ayuda de una astrónoma, descubrirá las respuestas a estas preguntas, y a muchas, desde el cielo de su patio. Porque practicar Astronomía en la ciudad también es posible... Y no necesitamos telescopio para ello, tan sólo nuestros ojos y un pedacito de cielo! \n\nPara todo público.…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-08/Vacaciones%20de%20Invierno%20en%20CAM%20-%20Guillermo%20Turin%20Bootello%20%2821%29.jpg.webp?itok=QV7DHZii",
+   "url": "https://www.rosario.gob.ar/inicio/funciones-y-proyecciones-fulldome-en-la-sala-planetario-0",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/funciones-y-proyecciones-fulldome-en-la-sala-planetario-0",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Cine",
+   "publico": "Todo público",
+   "id": "ewuh7bl"
+  },
+  {
    "titulo": "Inauguración de la muestra fotográfica \"¿Será que tú me conoces?”",
    "inicio": "2026-12-11T18:00:00-03:00",
    "fin": "",
    "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
    "descripcion": "El viernes 11 de diciembre, a las 18 h, se inaugurará en el Centro Municipal de Distrito Centro Antonio Berni (Wheelwright 1486) la muestra fotográfica \"¿Será que tú me conoces?\", realizada por el colectivo Miradas Cotidianas y con curaduría de Martín Toyé.\n\nEntrada gratuita\n\nLa exposición reúne imágenes realizadas a partir de recorridos por distintos sectores del Distrito Centro. A través de caminatas y observaciones de escenas cotidianas, las fotografías construyen un registro sensible de la ciudad, sus espacios, sus transformaciones y las distintas formas de habitarla.\n\nLejos de buscar…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-27%20at%2011.41.58.jpeg.webp?itok=-X07hjrE",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-27%20at%2011.41.58.jpeg.webp?itok=ifakjLkP",
    "url": "https://www.rosario.gob.ar/inicio/inauguracion-de-la-muestra-fotografica-sera-que-tu-me-conoces",
    "entradas": {
     "gratis": true,
