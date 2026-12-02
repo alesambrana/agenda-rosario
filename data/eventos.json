@@ -1,45 +1,9 @@
 {
- "actualizado": "2026-11-30T21:44:49.866Z",
+ "actualizado": "2026-12-02T06:16:05.079Z",
  "eventos": [
   {
-   "titulo": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
-   "inicio": "2026-11-28",
-   "fin": "2027-04-02",
-   "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
-   "descripcion": "El 79 Salón Nacional de Rosario ya se puede visitar en el macro.\n\nCon 30 propuestas seleccionadas entre más de 1.400 proyectos de artistas de todo el país, esta edición reúne una diversidad de lenguajes, disciplinas y perspectivas que dan cuenta de la vitalidad de la escena artística contemporánea.\n\nOrganizado por la Municipalidad de Rosario, el Salón celebra diez años consecutivos con el Museo de arte contemporáneo de Rosario como sede oficial. Es uno de los certámenes más importantes del país y, desde 1995, el primero en abrir su convocatoria sin distinción de disciplinas. Una iniciativa…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=tlsz4Ofi",
-   "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "e1wj9kpi"
-  },
-  {
-   "titulo": "Emergentes 2026 en el CEC",
-   "inicio": "2026-11-28",
-   "fin": "2027-02-28",
-   "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
-   "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
-   "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "eiezbsh"
-  },
-  {
    "titulo": "Hystér?sis. Anatomía del roce",
-   "inicio": "2026-11-28",
+   "inicio": "2026-12-01",
    "fin": "2026-12-22",
    "lugar": "Rosario",
    "descripcion": "Del 22 de octubre al 22 de diciembre, a partir de las 20 h en Burana bART (Callao 1028) se presenta Hystér?sis. Anatomía del roce, exposición del artista Joan Manuel Medina. A través de un proceso manual de experimentación cromática, compone trece obras pictóricas sobre sustratos impresos en offset y lona vinílica recicladas del descarte de la industria gráfica.\n\nCon el gesto físico del dripping y el splat (salpicado), el color - fondo /figura- está delimitado por dos unidades de Pantone que contrastan fuertemente por complementariedad.La obra presenta un diálogo tenso entre el orden del…",
@@ -53,11 +17,29 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Música",
    "publico": "Todo público",
-   "id": "e16vjtmk"
+   "id": "e16vkgk6"
+  },
+  {
+   "titulo": "Muestra Huellas de lo humano",
+   "inicio": "2026-12-01",
+   "fin": "2026-12-14",
+   "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
+   "descripcion": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que permanece, aun cuando su origen o su función hayan quedado en el olvido. \n\nLa propuesta también expresa afinidad estética con el Ruinenlust, concepto alemán que expresa la fascinación por las ruinas y los…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=ZebleBIX",
+   "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "etu48a6"
   },
   {
    "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
-   "inicio": "2026-11-28",
+   "inicio": "2026-12-01",
    "fin": "2027-01-31",
    "lugar": "Museo de la Memoria, Rosario",
    "descripcion": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se inaugura 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. \n\nOrganizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario colectivo, desde las primeras denuncias hasta la ampliación contemporánea de las agendas de memoria, verdad y justicia. \n\nUna retrospectiva de los 24 de marzo en Rosario.\n\nLa muestra podrá…",
@@ -71,83 +53,11 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "emlge64"
-  },
-  {
-   "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
-   "inicio": "2026-11-28",
-   "fin": "2027-04-04",
-   "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
-   "descripcion": "La Ruta de los Azulejos. Historia, artes y oficios de la ciudad es la nueva producción del Museo de la Ciudad, que invita a recorrer la historia de Rosario a través de sus azulejos, entendidos no solo como elementos decorativos sino como huellas de identidad urbana. Nacidos de la arcilla y el fuego los azulejos han sido históricamente mucho más que un recurso constructivo: son la unidad mínima en donde converge el arte, la técnica y la vida cotidiana. Como testigos silenciosos, estas piezas de cerámica vidriada desperdigadas en la trama de la ciudad, custodian el paso del tiempo y nos…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=0YCyIyNB",
-   "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "evsj40y"
-  },
-  {
-   "titulo": "Circuitos Culturales +65: visitas especiales",
-   "inicio": "2026-11-28T17:30:00-03:00",
-   "fin": "2026-12-22",
-   "lugar": "Rosario",
-   "descripcion": "Se encuentra abierta la preinscripción a las Visitas Especiales, en el marco de los Circuitos Culturales +65. Las mismas constan de 4 ejes y las personas interesadas se podrán inscribir al que más les interesen. \n\nPreinscripción previa\n\nEje Arte e Historia\n\nVisita Mediada a \"La Ruta de los Azulejos\". Museo de la Ciudad Wladimir Mikielievich – Bv. Oroño 2361. Fechas: 17/11 y 24/11 a las 10 h.\nLa Casa Museo, recorriendo los gestos del tiempo. Museo Municipal de Arte Decorativo Firma y Odilio Estevez – Santa Fe 748. Fechas: 17/11, 24/11, 15/12 y 22/12 a las 10 h.\nVisita al 79° Salón Nacional y…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=g-zLA5CV",
-   "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "euvkkdh"
-  },
-  {
-   "titulo": "Talleres de teatro Patatús en Felipa, la casa del fondo",
-   "inicio": "2026-11-30",
-   "fin": "",
-   "lugar": "Rosario",
-   "descripcion": "Los días lunes 9, 16 y 23 de febrero, y durante el resto del año hasta el 30 de noviembre, siempre los lunes, de 19 a 21 hs, se dictan los talleres de teatro Patatús en La Felipa. Coordina: Silvina Santos Cotonat. Destinado a jóvenes y adultos mayores de 16 años, sin límite de edad.\n\nTaller de verano $45.000. Taller anual $50.000. Clase $15.000. Más info e inscripción: 341-7414959 / @silvisantoscotonat\n\nEncuentros presenciales, semanales, de dos horas de duración, en un ambiente respetuoso, contemplando los tiempos y necesidades de cada participante del taller. Es por eso que este puede ser…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Patatus.png.webp?itok=0JqIwCiM",
-   "url": "https://www.rosario.gob.ar/inicio/talleres-de-teatro-patatus-en-felipa-la-casa-del-fondo",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/talleres-de-teatro-patatus-en-felipa-la-casa-del-fondo",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Teatro",
-   "publico": "Adultos (+18)",
-   "id": "ecb6pxg"
-  },
-  {
-   "titulo": "Muestra Huellas de lo humano",
-   "inicio": "2026-11-30",
-   "fin": "2026-12-14",
-   "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
-   "descripcion": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que permanece, aun cuando su origen o su función hayan quedado en el olvido. \n\nLa propuesta también expresa afinidad estética con el Ruinenlust, concepto alemán que expresa la fascinación por las ruinas y los…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=kSyvBFYR",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "etu3ld7"
+   "id": "emlh13q"
   },
   {
    "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
-   "inicio": "2026-11-30T13:30:00-03:00",
+   "inicio": "2026-12-01T13:30:00-03:00",
    "fin": "2027-02-05",
    "lugar": "Biblioteca Argentina Dr. Juan Álvarez, Rosario",
    "descripcion": "En el hall de la planta baja de la Biblioteca Argentina Dr. Juan Álvarez se encuentra exhibida la muestra “Balcarce 681” para vivir la experiencia de recorrer la historia de una serie de fotografías inéditas tomadas al músico Rodolfo (Fito) Páez por el fotógrafo Alejandro Lamas y publicadas en el n.° 10 de la revista “Risario” en marzo de 1983. Las fotos fueron captadas en su casa, ubicada en esa dirección en Rosario. Con entrada libre y gratuita.\n\nLa muestra se compone de fotografías en blanco y negro de película de rollo captadas por el fotógrafo Alejandro Lamas. En su mayoría fueron…",
@@ -161,25 +71,43 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "e1h90knz"
+   "id": "e1h917ky"
   },
   {
-   "titulo": "Taller de actuación Cuerpos Crudos en Sala Tandava",
-   "inicio": "2026-11-30T20:30:00-03:00",
-   "fin": "2026-12-14",
-   "lugar": "Sala Tandava, Rosario",
-   "descripcion": "Desde el lunes 2 de marzo hasta el lunes 14 de diciembre, (todos los lunes de 18:30 a 20:30 hs), se llevará adelante el taller de actuación Cuerpos Crudos ( anual adultos 2025), coordinado por María Eugenia Ledesma y Gustavo Maffei, en Sala Tandava.\n\nCosto del taller: $40.000\n\nEl cuerpo es un acontecimiento. Sucede todo el tiempo. Piensa. Se organiza. Actúa. También falla. Se propone activar procedimientos que estimulen el imaginario físico-expresivo. Descubrir habilidades, signos compositivos, para generar lenguajes escénicos posibles. Construir la escena a partir de indagar sobre las…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Cuerpos%20Crudos.png.webp?itok=Q2u0p1Vd",
-   "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
+   "titulo": "Circuitos Culturales +65: visitas especiales",
+   "inicio": "2026-12-01T17:30:00-03:00",
+   "fin": "2026-12-22",
+   "lugar": "Rosario",
+   "descripcion": "Se encuentra abierta la preinscripción a las Visitas Especiales, en el marco de los Circuitos Culturales +65. Las mismas constan de 4 ejes y las personas interesadas se podrán inscribir al que más les interesen. \n\nPreinscripción previa\n\nEje Arte e Historia\n\nVisita Mediada a \"La Ruta de los Azulejos\". Museo de la Ciudad Wladimir Mikielievich – Bv. Oroño 2361. Fechas: 17/11 y 24/11 a las 10 h.\nLa Casa Museo, recorriendo los gestos del tiempo. Museo Municipal de Arte Decorativo Firma y Odilio Estevez – Santa Fe 748. Fechas: 17/11, 24/11, 15/12 y 22/12 a las 10 h.\nVisita al 79° Salón Nacional y…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=g-zLA5CV",
+   "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales",
    "entradas": {
     "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
+    "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales",
     "texto": "Consultar en la página oficial de la agenda municipal"
    },
    "fuente": "Agenda Municipal de Rosario",
-   "genero": "Teatro",
-   "publico": "Adultos (+18)",
-   "id": "e335x2m"
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "euvl7b3"
+  },
+  {
+   "titulo": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
+   "inicio": "2026-12-02",
+   "fin": "2027-04-02",
+   "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
+   "descripcion": "El 79 Salón Nacional de Rosario ya se puede visitar en el macro.\n\nCon 30 propuestas seleccionadas entre más de 1.400 proyectos de artistas de todo el país, esta edición reúne una diversidad de lenguajes, disciplinas y perspectivas que dan cuenta de la vitalidad de la escena artística contemporánea.\n\nOrganizado por la Municipalidad de Rosario, el Salón celebra diez años consecutivos con el Museo de arte contemporáneo de Rosario como sede oficial. Es uno de los certámenes más importantes del país y, desde 1995, el primero en abrir su convocatoria sin distinción de disciplinas. Una iniciativa…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=tlsz4Ofi",
+   "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "e1wja7n5"
   },
   {
    "titulo": "Muestra \"Parte de la religión\"",
@@ -187,7 +115,7 @@
    "fin": "2026-12-23",
    "lugar": "Secretaría de Cultura y Educación, Rosario",
    "descripcion": "La Secretaría de Cultura y Educación invita a \"Parte de la religión\", una muestra de la artista visual María Cravero, que propone un recorrido ilustrado por la vida y la trayectoria de Charly García. La misma puede visitarse de lunes a viernes de 7 a 19 h hasta el 29 de diciembre.\n\nA través de ilustraciones realizadas con marcadores y herramientas digitales, Cravero retrata al músico en sus distintas épocas, recuperando sus looks, gestos, expresiones y momentos emblemáticos. La muestra también reúne ilustraciones de Rosario realizadas con marcadores, incorporando un homenaje a la ciudad que…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=XXG6DEs6",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=lHrGVrEJ",
    "url": "https://www.rosario.gob.ar/inicio/muestra-parte-de-la-religion",
    "entradas": {
     "gratis": false,
@@ -200,12 +128,48 @@
    "id": "e15534r4"
   },
   {
+   "titulo": "Mendietas y otras posibilidades",
+   "inicio": "2026-12-02T11:00:00-03:00",
+   "fin": "2026-12-08",
+   "lugar": "Cultural Fontanarrosa, Rosario",
+   "descripcion": "Hace casi veinte años, el artista y gestor Dante Taparelli inició un proyecto que partía de una pregunta: qué otras posibilidades tiene Mendieta. Para responder invitó a más de una veintena de ilustradoras, ilustradores y artistas a reversionar al compañero de Inodoro Pereyra. El resultado fue una entrañable manada de Mendietas que forma parte de la memoria de todas y todos.\n\nEn el marco del Festival Fontanarrosa, el proyecto sobre la célebre creación del Negro regresa con un nuevo montaje que sitúa en el centro de la escena a los clásicos perritos de “Mendietas y otras posibilidades”. En…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Festival%20Fontanarrosa%20-%20Guillermo%20Turin%20Bootello%20%2817%29.jpg.webp?itok=iwiXqBvy",
+   "url": "https://www.rosario.gob.ar/inicio/mendietas-y-otras-posibilidades",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/mendietas-y-otras-posibilidades",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "e3y5njq"
+  },
+  {
+   "titulo": "Presentación del libro \"La mariposa ante el espejo y otros cuentos\", de Sarah Mulligan",
+   "inicio": "2026-12-02T18:00:00-03:00",
+   "fin": "",
+   "lugar": "Biblioteca Argentina Dr. Juan Álvarez, Rosario",
+   "descripcion": "En la Sala Angélica Gorodischer, ubicada en el 4° piso de la Biblioteca Argentina Dr. Juan Álvarez, se presentará el libro «La mariposa ante el espejo y otros cuentos» de Sarah Mulligan.\n\nBreve biografía\nSarah Mulligan (Seud.) es escritora e ilustradora de LIJ, compositora y disertante, académica y abogada. Es Académica Miembro de Número de la Academia de LIJ Argentina y corresponsal de ALIJ en Rosario. Es autora de cinco libros infantiles y de más de un centenar de canciones infantiles. Obtuvo el Primer Premio ALIJ 2019 y 2º Premio Concurso Literario “CON SO DIS”. Diplomada en LIJ…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Presentaci%C3%B3n-del-libro-La-mariposa-ante-el-espejo-y-otros-cuentos%2C-de-Sarah-Mulligan-en-la-Biblioteca-Argentina_0.png.webp?itok=ryHGXxpT",
+   "url": "https://www.rosario.gob.ar/inicio/presentacion-del-libro-la-mariposa-ante-el-espejo-y-otros-cuentos-de-sarah-mulligan",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/presentacion-del-libro-la-mariposa-ante-el-espejo-y-otros-cuentos-de-sarah-mulligan",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Infantil",
+   "publico": "Adultos (+18)",
+   "id": "exembqi"
+  },
+  {
    "titulo": "Cierre de año en el Distrito Noroeste",
    "inicio": "2026-12-03T17:00:00-03:00",
    "fin": "",
    "lugar": "Centro Territorial de Denuncias Centro Montevideo 1968, Rosario",
    "descripcion": "El Distrito Noroeste organiza una muestra de los talleres culturales que se estuvieron dando durante el año. Para el cierre de la jornada, a las 19 h la Escuela Orquesta Barrio Ludueña presentará un concierto en el recientemente re-inagurado auditorio del distrito.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Fin%20de%20a%C3%B1o%20noroeste%281%29.jpg.webp?itok=N6JEGiKJ",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Fin%20de%20a%C3%B1o%20noroeste%281%29.jpg.webp?itok=cfEz_OmR",
    "url": "https://www.rosario.gob.ar/inicio/cierre-de-ano-en-el-distrito-noroeste",
    "entradas": {
     "gratis": false,
@@ -236,6 +200,24 @@
    "id": "ec6f0bo"
   },
   {
+   "titulo": "Emergentes 2026 en el CEC",
+   "inicio": "2026-12-04",
+   "fin": "2027-02-28",
+   "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
+   "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
+   "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
+    "texto": "Entrada libre y gratuita"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "eiezyq6"
+  },
+  {
    "titulo": "Muestra/talleres Colegas",
    "inicio": "2026-12-04",
    "fin": "2026-12-18",
@@ -254,12 +236,30 @@
    "id": "e1ged2gs"
   },
   {
+   "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
+   "inicio": "2026-12-05",
+   "fin": "2027-04-04",
+   "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
+   "descripcion": "La Ruta de los Azulejos. Historia, artes y oficios de la ciudad es la nueva producción del Museo de la Ciudad, que invita a recorrer la historia de Rosario a través de sus azulejos, entendidos no solo como elementos decorativos sino como huellas de identidad urbana. Nacidos de la arcilla y el fuego los azulejos han sido históricamente mucho más que un recurso constructivo: son la unidad mínima en donde converge el arte, la técnica y la vida cotidiana. Como testigos silenciosos, estas piezas de cerámica vidriada desperdigadas en la trama de la ciudad, custodian el paso del tiempo y nos…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=0YCyIyNB",
+   "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "evsjqyo"
+  },
+  {
    "titulo": "Funciones y proyecciones fulldome en la Sala Planetario",
    "inicio": "2026-12-05T17:00:00-03:00",
    "fin": "2026-12-19",
    "lugar": "Complejo Astronómico Municipal, Rosario",
    "descripcion": "Programación diciembreSábados y domingos de diciembre (hasta el 20 de diciembre) + feriados 7 y 8 diciembre - 17 y 18 h\n\n17:00 h | El cielo de tu patio \n\n\"¿Por qué la Luna cambia de forma?\", \"¿Dónde está la Osa Mayor?\", \"¿Esa luz que se mueve es un plato volador?\" Conocé a Camilo, un niño curioso que, con la ayuda de una astrónoma, descubrirá las respuestas a estas preguntas, y a muchas, desde el cielo de su patio. Porque practicar Astronomía en la ciudad también es posible... Y no necesitamos telescopio para ello, tan sólo nuestros ojos y un pedacito de cielo! \n\nPara todo público.…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-08/Vacaciones%20de%20Invierno%20en%20CAM%20-%20Guillermo%20Turin%20Bootello%20%2821%29.jpg.webp?itok=QV7DHZii",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-08/Vacaciones%20de%20Invierno%20en%20CAM%20-%20Guillermo%20Turin%20Bootello%20%2821%29.jpg.webp?itok=Bi5sdjXm",
    "url": "https://www.rosario.gob.ar/inicio/funciones-y-proyecciones-fulldome-en-la-sala-planetario-0",
    "entradas": {
     "gratis": false,
