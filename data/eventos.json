@@ -1,31 +1,13 @@
 {
- "actualizado": "2026-12-05T17:35:17.491Z",
+ "actualizado": "2026-12-06T17:31:38.451Z",
  "eventos": [
-  {
-   "titulo": "Hystér?sis. Anatomía del roce",
-   "inicio": "2026-12-01",
-   "fin": "2026-12-22",
-   "lugar": "Rosario",
-   "descripcion": "Del 22 de octubre al 22 de diciembre, a partir de las 20 h en Burana bART (Callao 1028) se presenta Hystér?sis. Anatomía del roce, exposición del artista Joan Manuel Medina. A través de un proceso manual de experimentación cromática, compone trece obras pictóricas sobre sustratos impresos en offset y lona vinílica recicladas del descarte de la industria gráfica.\n\nCon el gesto físico del dripping y el splat (salpicado), el color - fondo /figura- está delimitado por dos unidades de Pantone que contrastan fuertemente por complementariedad.La obra presenta un diálogo tenso entre el orden del…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/anatom%C3%ADa_roce_rosario.jpg.webp?itok=cygORXxL",
-   "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "e16vkgk6"
-  },
   {
    "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
    "inicio": "2026-12-01",
    "fin": "2027-01-31",
    "lugar": "Museo de la Memoria, Rosario",
    "descripcion": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se inaugura 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. \n\nOrganizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario colectivo, desde las primeras denuncias hasta la ampliación contemporánea de las agendas de memoria, verdad y justicia. \n\nUna retrospectiva de los 24 de marzo en Rosario.\n\nLa muestra podrá…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=MlhFYMf7",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=hwmF0cI3",
    "url": "https://www.rosario.gob.ar/inicio/50-veinticuatros.-sentidos-y-recorridos-de-las-marchas-por-memoria-verdad-y-justicia",
    "entradas": {
     "gratis": false,
@@ -43,7 +25,7 @@
    "fin": "2026-12-14",
    "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
    "descripcion": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que permanece, aun cuando su origen o su función hayan quedado en el olvido. \n\nLa propuesta también expresa afinidad estética con el Ruinenlust, concepto alemán que expresa la fascinación por las ruinas y los…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=ZebleBIX",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=kSyvBFYR",
    "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
    "entradas": {
     "gratis": false,
@@ -56,12 +38,30 @@
    "id": "etu48a6"
   },
   {
+   "titulo": "Hystér?sis. Anatomía del roce",
+   "inicio": "2026-12-01",
+   "fin": "2026-12-22",
+   "lugar": "Rosario",
+   "descripcion": "Del 22 de octubre al 22 de diciembre, a partir de las 20 h en Burana bART (Callao 1028) se presenta Hystér?sis. Anatomía del roce, exposición del artista Joan Manuel Medina. A través de un proceso manual de experimentación cromática, compone trece obras pictóricas sobre sustratos impresos en offset y lona vinílica recicladas del descarte de la industria gráfica.\n\nCon el gesto físico del dripping y el splat (salpicado), el color - fondo /figura- está delimitado por dos unidades de Pantone que contrastan fuertemente por complementariedad.La obra presenta un diálogo tenso entre el orden del…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/anatom%C3%ADa_roce_rosario.jpg.webp?itok=53XfpsGp",
+   "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Música",
+   "publico": "Todo público",
+   "id": "e16vkgk6"
+  },
+  {
    "titulo": "Circuitos Culturales +65: visitas especiales",
    "inicio": "2026-12-01T17:30:00-03:00",
    "fin": "2026-12-22",
    "lugar": "Rosario",
    "descripcion": "Se encuentra abierta la preinscripción a las Visitas Especiales, en el marco de los Circuitos Culturales +65. Las mismas constan de 4 ejes y las personas interesadas se podrán inscribir al que más les interesen. \n\nPreinscripción previa\n\nEje Arte e Historia\n\nVisita Mediada a \"La Ruta de los Azulejos\". Museo de la Ciudad Wladimir Mikielievich – Bv. Oroño 2361. Fechas: 17/11 y 24/11 a las 10 h.\nLa Casa Museo, recorriendo los gestos del tiempo. Museo Municipal de Arte Decorativo Firma y Odilio Estevez – Santa Fe 748. Fechas: 17/11, 24/11, 15/12 y 22/12 a las 10 h.\nVisita al 79° Salón Nacional y…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=InrDegFx",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=g-zLA5CV",
    "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales",
    "entradas": {
     "gratis": false,
@@ -79,7 +79,7 @@
    "fin": "2026-12-23",
    "lugar": "Secretaría de Cultura y Educación, Rosario",
    "descripcion": "La Secretaría de Cultura y Educación invita a \"Parte de la religión\", una muestra de la artista visual María Cravero, que propone un recorrido ilustrado por la vida y la trayectoria de Charly García. La misma puede visitarse de lunes a viernes de 7 a 19 h hasta el 29 de diciembre.\n\nA través de ilustraciones realizadas con marcadores y herramientas digitales, Cravero retrata al músico en sus distintas épocas, recuperando sus looks, gestos, expresiones y momentos emblemáticos. La muestra también reúne ilustraciones de Rosario realizadas con marcadores, incorporando un homenaje a la ciudad que…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=XXG6DEs6",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=lHrGVrEJ",
    "url": "https://www.rosario.gob.ar/inicio/muestra-parte-de-la-religion",
    "entradas": {
     "gratis": false,
@@ -97,7 +97,7 @@
    "fin": "2027-04-02",
    "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
    "descripcion": "El 79 Salón Nacional de Rosario ya se puede visitar en el macro.\n\nCon 30 propuestas seleccionadas entre más de 1.400 proyectos de artistas de todo el país, esta edición reúne una diversidad de lenguajes, disciplinas y perspectivas que dan cuenta de la vitalidad de la escena artística contemporánea.\n\nOrganizado por la Municipalidad de Rosario, el Salón celebra diez años consecutivos con el Museo de arte contemporáneo de Rosario como sede oficial. Es uno de los certámenes más importantes del país y, desde 1995, el primero en abrir su convocatoria sin distinción de disciplinas. Una iniciativa…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=7Cs75Lij",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=tlsz4Ofi",
    "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos",
    "entradas": {
     "gratis": false,
@@ -110,30 +110,12 @@
    "id": "e1wja7n6"
   },
   {
-   "titulo": "Geolocalizados. Una invitación a descubrir otras miradas, experiencias y formas de vincularse con el arte",
-   "inicio": "2026-12-03",
-   "fin": "2027-01-31",
-   "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
-   "descripcion": "El macro invita a recorrer Geolocalizados, una propuesta anual de arte participativo del Programa de Accesibilidad que reúne producciones de personas y grupos de distintos territorios, invitando a compartir sus miradas, identidades, experiencias y formas de habitar el mundo.\n\nA través de diferentes lenguajes y medios de expresión, la iniciativa busca ampliar las formas de participación y encuentro con el arte, entendiendo la accesibilidad cultural como un derecho y una práctica transformadora.\n\nEsta tercera y última exposición de 2026 reúne experiencias que dieron forma al ciclo durante el…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=wSunUdnM",
-   "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "e9cj4fi"
-  },
-  {
    "titulo": "Muestra colectiva \"Arte en trama\"",
    "inicio": "2026-12-03",
    "fin": "2026-12-29",
    "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
    "descripcion": "El Distrito Centro Antonio Berni invita a recorrer \"Arte en trama\", una muestra colectiva que reúne obras y objetos realizados por estudiantes de la Cátedra de Pintura II de la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario (UNR), a cargo de la profesora Andrea Zuliani Belluschi.\n\nLa propuesta explora las posibilidades expresivas del mundo textil mediante la incorporación de botones, hilos, tejidos y bordados, materiales que aportan nuevas formas, texturas y sentidos a las composiciones.\n\nA través de distintas técnicas y recursos, las obras construyen un recorrido por…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=75RIOhZV",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=GPFLtD-r",
    "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama",
    "entradas": {
     "gratis": false,
@@ -146,8 +128,44 @@
    "id": "etjucae"
   },
   {
+   "titulo": "Geolocalizados. Una invitación a descubrir otras miradas, experiencias y formas de vincularse con el arte",
+   "inicio": "2026-12-03",
+   "fin": "2027-01-31",
+   "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
+   "descripcion": "El macro invita a recorrer Geolocalizados, una propuesta anual de arte participativo del Programa de Accesibilidad que reúne producciones de personas y grupos de distintos territorios, invitando a compartir sus miradas, identidades, experiencias y formas de habitar el mundo.\n\nA través de diferentes lenguajes y medios de expresión, la iniciativa busca ampliar las formas de participación y encuentro con el arte, entendiendo la accesibilidad cultural como un derecho y una práctica transformadora.\n\nEsta tercera y última exposición de 2026 reúne experiencias que dieron forma al ciclo durante el…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=_-A4RZmp",
+   "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "e9cj4fi"
+  },
+  {
+   "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
+   "inicio": "2026-12-03T13:30:00-03:00",
+   "fin": "2027-02-05",
+   "lugar": "Biblioteca Argentina Dr. Juan Álvarez, Rosario",
+   "descripcion": "En el hall de la planta baja de la Biblioteca Argentina Dr. Juan Álvarez se encuentra exhibida la muestra “Balcarce 681” para vivir la experiencia de recorrer la historia de una serie de fotografías inéditas tomadas al músico Rodolfo (Fito) Páez por el fotógrafo Alejandro Lamas y publicadas en el n.° 10 de la revista “Risario” en marzo de 1983. Las fotos fueron captadas en su casa, ubicada en esa dirección en Rosario. Con entrada libre y gratuita.\n\nLa muestra se compone de fotografías en blanco y negro de película de rollo captadas por el fotógrafo Alejandro Lamas. En su mayoría fueron…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=A--OleRH",
+   "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
+    "texto": "Entrada libre y gratuita"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "e1h917l0"
+  },
+  {
    "titulo": "Mendietas y otras posibilidades",
-   "inicio": "2026-12-03T11:00:00-03:00",
+   "inicio": "2026-12-03T14:00:00-03:00",
    "fin": "2026-12-08",
    "lugar": "Cultural Fontanarrosa, Rosario",
    "descripcion": "Hace casi veinte años, el artista y gestor Dante Taparelli inició un proyecto que partía de una pregunta: qué otras posibilidades tiene Mendieta. Para responder invitó a más de una veintena de ilustradoras, ilustradores y artistas a reversionar al compañero de Inodoro Pereyra. El resultado fue una entrañable manada de Mendietas que forma parte de la memoria de todas y todos.\n\nEn el marco del Festival Fontanarrosa, el proyecto sobre la célebre creación del Negro regresa con un nuevo montaje que sitúa en el centro de la escena a los clásicos perritos de “Mendietas y otras posibilidades”. En…",
@@ -164,30 +182,12 @@
    "id": "e3y5njr"
   },
   {
-   "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
-   "inicio": "2026-12-03T13:30:00-03:00",
-   "fin": "2027-02-05",
-   "lugar": "Biblioteca Argentina Dr. Juan Álvarez, Rosario",
-   "descripcion": "En el hall de la planta baja de la Biblioteca Argentina Dr. Juan Álvarez se encuentra exhibida la muestra “Balcarce 681” para vivir la experiencia de recorrer la historia de una serie de fotografías inéditas tomadas al músico Rodolfo (Fito) Páez por el fotógrafo Alejandro Lamas y publicadas en el n.° 10 de la revista “Risario” en marzo de 1983. Las fotos fueron captadas en su casa, ubicada en esa dirección en Rosario. Con entrada libre y gratuita.\n\nLa muestra se compone de fotografías en blanco y negro de película de rollo captadas por el fotógrafo Alejandro Lamas. En su mayoría fueron…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=r1aK6Lvc",
-   "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "e1h917l0"
-  },
-  {
    "titulo": "Emergentes 2026 en el CEC",
    "inicio": "2026-12-04",
    "fin": "2027-02-28",
    "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
    "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=eVAU9v9N",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
    "entradas": {
     "gratis": true,
@@ -205,7 +205,7 @@
    "fin": "2026-12-18",
    "lugar": "Centro Cultural Parque de España / AECI, Rosario",
    "descripcion": "El viernes 30 de octubre, de 19 a 24 hs, en el marco de la Noche de Museos Abiertos, se inaugura en el Centro Cultural Parque de España la muestra Colegas. Prácticas colectivas de tejido expandido, curada por Analía Solomonoff.\n\nEntrada gratuita. Abierta jueves, viernes y sábados, de 16 a 20 h hasta el 19/12. Reapertura del 11/02/2027 al 20/3/2027.\n\nArtistxs / artesanxs vinculados al bordado, tejido y diseño de indumentaria se encuentran en las Galerías del CCPE para construir un proyecto colaborativo, trabajando desde una perspectiva expandida y problematizando la práctica del arte textil…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Muestra%20CCPE.png.webp?itok=hF4NXFC-",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Muestra%20CCPE.png.webp?itok=EBvuF1BI",
    "url": "https://www.rosario.gob.ar/inicio/muestratalleres-colegas",
    "entradas": {
     "gratis": true,
@@ -216,42 +216,6 @@
    "genero": "Artes visuales",
    "publico": "Familiar",
    "id": "e1ged2gs"
-  },
-  {
-   "titulo": "Muestra RosariGarcía",
-   "inicio": "2026-12-05",
-   "fin": "2027-01-31",
-   "lugar": "Rosario",
-   "descripcion": "La muestra propone un recorrido fotográfico y audiovisual sobre las visitas y el vínculo de Charly García con la ciudad de Rosario.\n\nRosariGarcía es una muestra, un homenaje y un viaje de cuatro décadas. El recorrido se compone de registros realizados por fotógrafos profesionales y fotografías caseras nunca vistas, afiches de conciertos y videos filmados en camarines, bares, teatros y estadios de nuestra ciudad.\n\nUn registro temporal y geográfico de su paso por nuestra ciudad con imágenes que exhiben una dimensión cotidiana e íntima, conformando un mapa de los lugares donde el artista dejó…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/CHARLY%20GARCIA%2006%202003%20-%20%20FOTO%20CELINA%20MUTTI%20LOVERA.jpg.webp?itok=c_A_AP99",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-rosarigarcia",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-rosarigarcia",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "efhfdr7"
-  },
-  {
-   "titulo": "Espacio Pokémon",
-   "inicio": "2026-12-05",
-   "fin": "2026-12-19",
-   "lugar": "Cultural Fontanarrosa, Rosario",
-   "descripcion": "Espacio Pokémon es una nueva propuesta impulsada por el Cultural Fontanarrosa junto a Comunidad Pokémon Rosario. Se trata de un espacio de encuentro periódico destinado al intercambio de Cartas Coleccionables Pokémon (TCG) que tiene lugar todos los sábados en la Planta Baja del Fontanarrosa.\n\nLa iniciativa está enfocada en la creación de un punto de encuentro entre la comunidad de fans y el público general, donde pueden intercambiar cartas coleccionables, compartir juegos y aprender técnicas específicas en relación al universo Pokémon, pensada para todas las edades, con entrada libre y…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/Foto%20Pok%C3%A9mon.jpg.webp?itok=tALXBbca",
-   "url": "https://www.rosario.gob.ar/inicio/espacio-pokemon",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/espacio-pokemon",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Familiar",
-   "id": "eq02yj0"
   },
   {
    "titulo": "Visitas a la muestra RosariGarcía",
@@ -290,138 +254,12 @@
    "id": "evsjqyo"
   },
   {
-   "titulo": "Voluntariado con niños y adultos mayores en Rosario",
-   "inicio": "2026-12-05",
-   "fin": "2026-12-05",
-   "lugar": "Av. Dante Alighieri 2485 — 2485 Avenida Dante Alighieri, Rosario",
-   "descripcion": "Sin descripción disponible. Consultá el enlace del evento para más información.",
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737011%2F1082019636043%2F1%2Foriginal.20261111-020741?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.561&fp-y=0.101&s=b3e6de90049af7f4ac3155bd5c6af667",
-   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-rosario-tickets-2004691458116",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-rosario-tickets-2004691458116",
-    "texto": "Comprá o reservá en el sitio del evento"
-   },
-   "fuente": "Eventbrite Rosario",
-   "genero": "Infantil",
-   "publico": "Adultos (+18)",
-   "id": "e13bbyvp"
-  },
-  {
-   "titulo": "Ponele Ficha en la Biblioteca Estrada",
-   "inicio": "2026-12-05T10:00:00-03:00",
-   "fin": "",
-   "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
-   "descripcion": "Último encuentro del año de juegos de mesa en la Biblioteca. En diciembre, de la mano del Club de Juegos Gremio Ramos invitamos a venir a armar un acto circense con diferentes piezas apiladas y en equilibrio, a encontrar el culpable de un asesinato y divertite con un juego de mesa artesanal. Gratis, para público a partir de los 7 años, con cupo de acuerdo a capacidad de sala.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-09/Ponele%20Ficha%20Abril%20Gestor%20%20900%20x%20600.png.webp?itok=KyiiAshP",
-   "url": "https://www.rosario.gob.ar/inicio/index.php/ponele-ficha-en-la-biblioteca-estrada-0",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/index.php/ponele-ficha-en-la-biblioteca-estrada-0",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Jóvenes",
-   "id": "ewqd2g5"
-  },
-  {
-   "titulo": "Máquina para cimática: cuando el sonido se transforma en imagen",
-   "inicio": "2026-12-05T18:00:00-03:00",
-   "fin": "",
-   "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
-   "descripcion": "Una propuesta que combina arte, ciencia y tecnología e invita a experimentar con las vibraciones, descubrir sus efectos y explorar las múltiples formas en que el sonido puede manifestarse. La cimática propone explorar a través de la relación entre sonido, frecuencia y vibración. \n\nMediante un dispositivo creado por el artista Ricardo Schnidring, es posible observar cómo las ondas sonoras producen movimientos y patrones geométricos, transformando un fenómeno habitualmente invisible en una experiencia visual y sensorial.\n\nActividad inclusiva, destinada a personas de todas las edades| Sin…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Instrumento%20de%20agua%20y%20sonido%20interactivo.png.webp?itok=9uaB80T4",
-   "url": "https://www.rosario.gob.ar/inicio/maquina-para-cimatica-cuando-el-sonido-se-transforma-en-imagen",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/maquina-para-cimatica-cuando-el-sonido-se-transforma-en-imagen",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Familiar",
-   "id": "epj6cjk"
-  },
-  {
-   "titulo": "Fiesta de Planeta Cabezón en La Playa de la Música",
-   "inicio": "2026-12-05T19:00:00-03:00",
-   "fin": "",
-   "lugar": "Rosario",
-   "descripcion": "El sábado 5 de diciembre a partir de las 19 h, Planeta Cabezón despide el año con una gran fiesta en la Playa de la Música. Habrá radio, feria de emprendedores, amenización musical por parte de Gonzulu, show en vivo a cargo de Los Cuentos de la Buena Pipa y cierre de la noche con Latina + Franco Zemog. En caso de lluvia, la actividad se reprograma.\n\nAnticipadas a la venta a $10.000 en yendo.ar\n\nPlaneta Cabezón, medio independiente de Rosario, cierra el año con una gran celebración en la Playa de la Música que reúne música en vivo, radio y feria.\n\nLa banda principal es Los Cuentos de la Buena…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Fiesta%20Planeta%20Cabez%C3%B3n.png.webp?itok=RtFJ8RBz",
-   "url": "https://www.rosario.gob.ar/inicio/fiesta-de-planeta-cabezon-en-la-playa-de-la-musica",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/fiesta-de-planeta-cabezon-en-la-playa-de-la-musica",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Jóvenes",
-   "id": "e1p4ruls"
-  },
-  {
-   "titulo": "Show de Natalia Nardiello",
-   "inicio": "2026-12-05T20:00:00-03:00",
-   "fin": "",
-   "lugar": "Plataforma Lavardén, Rosario",
-   "descripcion": "En el marco del ciclo Plataforma de novedades, la pianista y compositora Natalia Nardiello presenta su nuevo EP \"El piano y yo\", una propuesta musical íntima, elegante y sincera que celebra la riqueza de la música popular. \n\nA través de composiciones originales cargadas de emoción y destreza técnica, el concierto propone un viaje sonoro que fusiona blues, boogie-woogie, tango y canción criolla.\n \n\nEntradas en venta aquí",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Natalia_Nardiello.png.webp?itok=fhdrHoS0",
-   "url": "https://www.rosario.gob.ar/inicio/show-de-natalia-nardiello",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/show-de-natalia-nardiello",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "e1caajhv"
-  },
-  {
-   "titulo": "DJ SET Damiane + proyección \"RosariGarcía, el documental\"",
-   "inicio": "2026-12-05T20:00:00-03:00",
-   "fin": "",
-   "lugar": "Galpón 11, Rosario",
-   "descripcion": "En el Galpón se podrá disfrutar una jornada de música a cargo de Dj Damiane. Músico, DJ y productor de Rosario. Su propuesta fusiona el house, el funk y el soul, combinando sonidos electrónicos, instrumentos en vivo y el groove. \n\nA las 22h, se proyectará: RosariGarcía, el documental. Un recorrido audiovisual por la presencia e influencia de la música de Charly en nuestra ciudad. Con testimonios de Flor Croci, Joel Tortul, Sandra Corizzo, Nahuel Marquet, entre otros músicos locales.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/IMG_4916.JPG%20%281%29.jpeg.webp?itok=0QGOJk7u",
-   "url": "https://www.rosario.gob.ar/inicio/dj-set-damiane-proyeccion-rosarigarcia-el-documental",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/dj-set-damiane-proyeccion-rosarigarcia-el-documental",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "e1txje3y"
-  },
-  {
-   "titulo": "Noche en mi barrio - Industrial",
-   "inicio": "2026-12-05T20:00:00-03:00",
-   "fin": "",
-   "lugar": "Rosario",
-   "descripcion": "¡Shows y música en vivo a pura cumbia para que nadie se quede quieto!\n\nLos más chicos van a tener su lugar en la plaza de juegos infantiles.\nEn las Ferias vas a encontrar el trabajo de emprendedores y productores de la ciudad. Comprar acá es apoyar a quienes hacen crecer al barrio.\n A los clásicos gastronómicos del barrio se suman foodtrucks para que encuentres la opción que más te guste.\n\nAdemás, vamos a homenajear a quienes hacen grande al barrio:\n\nLos comerciantes del centro comercial, por su extensa trayectoria\nEl Deportivo Unión Central, en su Centenario\nLa Organización de Vecinos…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-12-01%20at%2010.36.07.jpeg.webp?itok=o8WrvS2f",
-   "url": "https://www.rosario.gob.ar/inicio/noche-en-mi-barrio-industrial-1",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/noche-en-mi-barrio-industrial-1",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "ewwd4j4"
-  },
-  {
    "titulo": "Verano en La Isla de los Inventos",
    "inicio": "2026-12-05T20:30:00-03:00",
    "fin": "2027-02-28",
    "lugar": "La Isla de los Inventos, Rosario",
    "descripcion": "El río, la luna y el riel\n\nDurante este verano, los vagones, las vías y la Calle de la Celebración se encienden con propuestas especiales al final de cada jornada.\n\nToda la Isla toda. Y además... más!\n\nLos viernes: Veladas de juegos de mesa Con amigos o en familia.... Armá equipo y vení\n\nLos sábados: Vamos las bandas! Toca la generación que nació con la Isla + teloneros destacados. En la calle de la celebración.\n\nLos domingos: Cine sobre las vías La Random de El Cairo a la luz de la luna. Traé tu reposera, acá hacemos el pochoclo.\n\nEn caso de lluvia se suspende sólo la programación prevista…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-verano.jpg.webp?itok=iUnmmNm0",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-verano.jpg.webp?itok=D_1Uc-2d",
    "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0",
    "entradas": {
     "gratis": false,
@@ -434,40 +272,40 @@
    "id": "ewi7o20"
   },
   {
-   "titulo": "Benjamín Amadeo en Rosario",
-   "inicio": "2026-12-05T21:00:00-03:00",
+   "titulo": "Fiesta por el día de aniversario de Refinería",
+   "inicio": "2026-12-06T18:00:00-03:00",
    "fin": "",
    "lugar": "Rosario",
-   "descripcion": "El sábado 5 de diciembre, a partir de las 21 h, en el Metropolitano - Lotus (Echeverría 175) se presenta Benjamín Amadeo. El cantautor acaba de estrenar el single «Mil disparos», como segundo adelanto de lo que será su nuevo álbum de estudio y anunció una gira con parada obligatoria en la ciudad, diferentes localidades de Argentina y la región.\n\nBenjamín Amadeo arrancó el 2026 marcando un nuevo capítulo en su evolución artística tanto sonora como conceptual. De esta manera llegó el lanzamiento de «Mil disparos» , el segundo adelanto de su nuevo álbum de estudio que verá la luz en agosto de…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-07/benja_amadeo_rosario.jpg.webp?itok=786mqV23",
-   "url": "https://www.rosario.gob.ar/inicio/index.php/benjamin-amadeo-en-rosario",
+   "descripcion": "El domingo 6 de diciembre, de 18 a 00 hs, se llevará adelante una actividad cultural en REFI, organizada por el museo itinerante de Refinería, en el marco del aniversario del barrio.\n\nEntrada gratuita\n\nHabrá candombe, bandas en vivo, milonga, danza, muestra fotográfica y audiovisual. No se suspende por lluvia.",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Aniversario%20REFI.png.webp?itok=rwG1Fm2q",
+   "url": "https://www.rosario.gob.ar/inicio/fiesta-por-el-dia-de-aniversario-de-refineria",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/fiesta-por-el-dia-de-aniversario-de-refineria",
+    "texto": "Entrada libre y gratuita"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Música",
+   "publico": "Todo público",
+   "id": "e11c17ha"
+  },
+  {
+   "titulo": "Tiago canta Charly",
+   "inicio": "2026-12-06T20:30:00-03:00",
+   "fin": "",
+   "lugar": "Galpón 11, Rosario",
+   "descripcion": "En un show íntimo, Tiago Galíndez propone un viaje por el universo García acompañado de Pato Masini y Santi Bautista en pianos. \n\nTiago Galíndez es músico, compositor y cantante, con una extensa trayectoria dentro de la escena del rock rosarino. A lo largo de su carrera ha liderado distintos proyectos musicales, editado más de 20 discos con canciones originales y desarrollado una identidad artística marcada por el rock, el pop, el folk y la influencia de grandes compositores de la música popular. En 2023 fue distinguido por el Concejo Municipal de Rosario en reconocimiento a su trayectoria…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-12-01%20at%2013.33.43%20%281%29.jpeg.webp?itok=-j2eRfVw",
+   "url": "https://www.rosario.gob.ar/inicio/tiago-canta-charly",
    "entradas": {
     "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/index.php/benjamin-amadeo-en-rosario",
+    "url": "https://www.rosario.gob.ar/inicio/tiago-canta-charly",
     "texto": "Consultar en la página oficial de la agenda municipal"
    },
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Música",
    "publico": "Todo público",
-   "id": "e1qana26"
-  },
-  {
-   "titulo": "Vamos las Bandas! en Diciembre",
-   "inicio": "2026-12-05T23:30:00-03:00",
-   "fin": "2026-12-26",
-   "lugar": "La Isla de los Inventos, Rosario",
-   "descripcion": "Toca la generación que nació con la Isla + teloneros destacados.\n\nProgramación día por día:\nNoche 1 - 5 de diciembre\n\nAmbulantes\nAurico\nSuave lomito\n\nNoche 2 - 12 de diciembre\n\nJuan Quintero\nEnsamble estudiantil 4to A/C Nigelia Soria\nCKCK\n\nNoche 3 - 19 de diciembre\n\nMercedes Borrell\nCarlos Aguirre\nTunisia\n\nNoche 4 - 26 de diciembre\n\nLos Románticos del Paraná\nChula Suleimen\nCalabaza\n\nAtención: En caso de lluvia, se suspende.\n\nEscenario en La Calle de la Celebración, ingreso por calle Schiffner (dentro del Parque)\n\nMás información en: Instagram y Facebook",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/Banda.jpg.webp?itok=eXIMopBF",
-   "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Jóvenes",
-   "id": "erpqwni"
+   "id": "euqy5pm"
   },
   {
    "titulo": "Encendido del arbolito de Navidad",
@@ -475,7 +313,7 @@
    "fin": "",
    "lugar": "Rosario",
    "descripcion": "Este martes 8 de diciembre, la rotonda de Pellegrini y Oroño es el escenario del encendido del tradicional arbolito de Navidad. Un evento gratuito para toda la familia con música en vivo y espectáculos que anticipan el esperado momento del encendido, previsto para las 20:30 horas.\n\nDesde las 19 y hasta las 23h tendrá lugar un homenaje a la cumbia santafesina con Lucho de La Vanidosa, Azul Saita, Marcos López de La Revancha, Vane Baccelliere de Girda y los del Alba, Morla de Los Peñaloza y DJ Mancinelli.\n\nEn simultáneo se encenderán los arbolitos ubicados en Plaza Olga Cossetini (Maciel y…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2025-12/Encendido-del-Arbolito-Oro%C3%B1o-y-Pellegrini-%28Silvina-La-Calamita%29-%2834%29.jpg.webp?itok=3TvIlxoy",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2025-12/Encendido-del-Arbolito-Oro%C3%B1o-y-Pellegrini-%28Silvina-La-Calamita%29-%2834%29.jpg.webp?itok=SjVM1Dhi",
    "url": "https://www.rosario.gob.ar/inicio/encendido-del-arbolito-de-navidad",
    "entradas": {
     "gratis": true,
@@ -493,7 +331,7 @@
    "fin": "",
    "lugar": "Galpón 11, Rosario",
    "descripcion": "Durante la jornada, se podrá disfrutar de un set de música a cargo de la Dj Iva Rough.\n\nA las 22 h, se proyectará RosariGarcía,el documental. Un recorrido audiovisual por la presencia e influencia de la música de Charly en nuestra ciudad. Con testimonios de Flor Croci, Joel Tortul, Sandra Corizzo, Nahuel Marquet, entre otros músicos locales.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-12-01%20at%2012.38.42%20%281%29.jpeg.webp?itok=o3KcmW0U",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-12-01%20at%2012.38.42%20%281%29.jpeg.webp?itok=_Rtjgw6N",
    "url": "https://www.rosario.gob.ar/inicio/dj-set-iva-rough-proyeccion-rosarigarciael-documental",
    "entradas": {
     "gratis": false,
@@ -511,7 +349,7 @@
    "fin": "",
    "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
    "descripcion": "El viernes 11 de diciembre, a las 18 h, se inaugurará en el Centro Municipal de Distrito Centro Antonio Berni (Wheelwright 1486) la muestra fotográfica \"¿Será que tú me conoces?\", realizada por el colectivo Miradas Cotidianas y con curaduría de Martín Toyé.\n\nEntrada gratuita\n\nLa exposición reúne imágenes realizadas a partir de recorridos por distintos sectores del Distrito Centro. A través de caminatas y observaciones de escenas cotidianas, las fotografías construyen un registro sensible de la ciudad, sus espacios, sus transformaciones y las distintas formas de habitarla.\n\nLejos de buscar…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-27%20at%2011.41.58.jpeg.webp?itok=ifakjLkP",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-27%20at%2011.41.58.jpeg.webp?itok=-X07hjrE",
    "url": "https://www.rosario.gob.ar/inicio/inauguracion-de-la-muestra-fotografica-sera-que-tu-me-conoces",
    "entradas": {
     "gratis": true,
