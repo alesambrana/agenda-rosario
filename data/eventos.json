@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T22:14:44.452Z",
+ "actualizado": "2026-12-08T20:59:53.928Z",
  "eventos": [
   {
    "titulo": "Hystér?sis. Anatomía del roce",
@@ -43,7 +43,7 @@
    "fin": "2026-12-14",
    "lugar": "Biblioteca Pública Municipal José Manuel Estrada, Rosario",
    "descripcion": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que permanece, aun cuando su origen o su función hayan quedado en el olvido. \n\nLa propuesta también expresa afinidad estética con el Ruinenlust, concepto alemán que expresa la fascinación por las ruinas y los…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=ZebleBIX",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=kSyvBFYR",
    "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano",
    "entradas": {
     "gratis": false,
@@ -164,30 +164,12 @@
    "id": "e1h917l0"
   },
   {
-   "titulo": "Mendietas y otras posibilidades",
-   "inicio": "2026-12-03T14:00:00-03:00",
-   "fin": "2026-12-08",
-   "lugar": "Cultural Fontanarrosa, Rosario",
-   "descripcion": "Hace casi veinte años, el artista y gestor Dante Taparelli inició un proyecto que partía de una pregunta: qué otras posibilidades tiene Mendieta. Para responder invitó a más de una veintena de ilustradoras, ilustradores y artistas a reversionar al compañero de Inodoro Pereyra. El resultado fue una entrañable manada de Mendietas que forma parte de la memoria de todas y todos.\n\nEn el marco del Festival Fontanarrosa, el proyecto sobre la célebre creación del Negro regresa con un nuevo montaje que sitúa en el centro de la escena a los clásicos perritos de “Mendietas y otras posibilidades”. En…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Festival%20Fontanarrosa%20-%20Guillermo%20Turin%20Bootello%20%2817%29.jpg.webp?itok=XSXaTpeG",
-   "url": "https://www.rosario.gob.ar/inicio/mendietas-y-otras-posibilidades",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/mendietas-y-otras-posibilidades",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "e3y5njr"
-  },
-  {
    "titulo": "Emergentes 2026 en el CEC",
    "inicio": "2026-12-04",
    "fin": "2027-02-28",
    "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
    "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=eVAU9v9N",
    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
    "entradas": {
     "gratis": true,
@@ -223,7 +205,7 @@
    "fin": "2027-04-04",
    "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
    "descripcion": "La Ruta de los Azulejos. Historia, artes y oficios de la ciudad es la nueva producción del Museo de la Ciudad, que invita a recorrer la historia de Rosario a través de sus azulejos, entendidos no solo como elementos decorativos sino como huellas de identidad urbana. Nacidos de la arcilla y el fuego los azulejos han sido históricamente mucho más que un recurso constructivo: son la unidad mínima en donde converge el arte, la técnica y la vida cotidiana. Como testigos silenciosos, estas piezas de cerámica vidriada desperdigadas en la trama de la ciudad, custodian el paso del tiempo y nos…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=3YrDwQXy",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=0YCyIyNB",
    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad",
    "entradas": {
     "gratis": false,
@@ -234,42 +216,6 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "evsjqyo"
-  },
-  {
-   "titulo": "Taller de actuación Cuerpos Crudos en Sala Tandava",
-   "inicio": "2026-12-07T20:30:00-03:00",
-   "fin": "2026-12-14",
-   "lugar": "Sala Tandava, Rosario",
-   "descripcion": "Desde el lunes 2 de marzo hasta el lunes 14 de diciembre, (todos los lunes de 18:30 a 20:30 hs), se llevará adelante el taller de actuación Cuerpos Crudos ( anual adultos 2025), coordinado por María Eugenia Ledesma y Gustavo Maffei, en Sala Tandava.\n\nCosto del taller: $40.000\n\nEl cuerpo es un acontecimiento. Sucede todo el tiempo. Piensa. Se organiza. Actúa. También falla. Se propone activar procedimientos que estimulen el imaginario físico-expresivo. Descubrir habilidades, signos compositivos, para generar lenguajes escénicos posibles. Construir la escena a partir de indagar sobre las…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Cuerpos%20Crudos.png.webp?itok=WbdTT9Go",
-   "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Teatro",
-   "publico": "Adultos (+18)",
-   "id": "e336jzr"
-  },
-  {
-   "titulo": "Charla: Mil vidas de Charly García a cargo del periodista Dany Jimenez",
-   "inicio": "2026-12-07T20:30:00-03:00",
-   "fin": "",
-   "lugar": "Galpón 11, Rosario",
-   "descripcion": "Dany Jimenez, periodista y actual director musical de Vorterix, dará la charla Mil vidas de Charly García en el auditorio del Galpón. \nUn recorrido histórico por la obra y las vivencias de uno de los más grandes compositores del rock argentino. Nos adentraremos en sus inicios en Caballito, repasaremos su vínculo con Rosario y analizamos su presente y su legado como ciudadano del mundo.\n\nDani Jimenez\nNació en la Ciudad de Buenos Aires en 1971, es periodista, docente y trabaja en medios de comunicación desde 1995 hasta la fecha.\nEn radio se desempeñó en diferentes espacios como conductor y…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-12-02%20at%2010.09.27%20%286%29_0.jpeg.webp?itok=G-noFEIe",
-   "url": "https://www.rosario.gob.ar/inicio/charla-mil-vidas-de-charly-garcia-cargo-del-periodista-dany-jimenez",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/charla-mil-vidas-de-charly-garcia-cargo-del-periodista-dany-jimenez",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "ewg4b7e"
   },
   {
    "titulo": "Encendido del arbolito de Navidad",

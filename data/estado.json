@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-07T22:14:44.452Z",
- "total": 18,
+ "actualizado": "2026-12-08T20:59:53.929Z",
+ "total": 15,
  "fuentes": [
   {
    "fuente": "Agenda Municipal de Rosario",
    "ok": true,
-   "encontrados": 18,
-   "publicados": 18,
-   "segundos": 8.2
+   "encontrados": 15,
+   "publicados": 15,
+   "segundos": 4.2
   },
   {
    "fuente": "Eventbrite Rosario",
