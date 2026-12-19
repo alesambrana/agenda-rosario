@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-18T15:28:15.908Z",
- "total": 31,
+ "actualizado": "2026-12-19T14:47:20.966Z",
+ "total": 32,
  "fuentes": [
   {
    "fuente": "Agenda Municipal de Rosario",
    "ok": true,
-   "encontrados": 27,
-   "publicados": 27,
-   "segundos": 3.9
+   "encontrados": 30,
+   "publicados": 30,
+   "segundos": 8.8
   },
   {
    "fuente": "Eventbrite Rosario",
    "ok": false,
    "error": "HTTP 405 en https://www.eventbrite.com.ar/d/argentina--rosario/events/",
-   "conservados": 4
+   "conservados": 2
   }
  ]
 }
