@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T15:59:13.119Z",
+ "actualizado": "2026-12-25T16:03:35.657Z",
  "eventos": [
   {
    "titulo": "EXPERIMENTAL. Museo de Ciencias en Movimiento",
@@ -7,7 +7,7 @@
    "fin": "2027-01-28",
    "lugar": "Complejo Astronómico Municipal, Rosario",
    "descripcion": "Experimental es una invitación a recorrer los territorios de las ciencias, mundos inacabados, interactivos y dinámicos, de fronteras borrosas, envueltos en procesos de incesante construcción, diálogo, posicionamiento y validación. \n\nEs ciencia en juego, exploración que sale al encuentro de la filosofía, las tecnologías y las artes; donde los aprendizajes tienen a la curiosidad como brújula y nos llevan por los caminos del tiempo, recuperando el asombro de otras épocas y promoviendo la fascinación ante los nuevos descubrimientos. \n\nEs ciencia para participar, para diseñar nuevas formas de…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/WhatsApp%20Image%202026-02-03%20at%2012.58.02.jpeg.webp?itok=GHGCKshi",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/WhatsApp%20Image%202026-02-03%20at%2012.58.02.jpeg.webp?itok=CAnjIf8p",
    "url": "https://www.rosario.gob.ar/inicio/experimental.-museo-de-ciencias-en-movimiento",
    "entradas": {
     "gratis": false,
@@ -25,7 +25,7 @@
    "fin": "2026-12-29",
    "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
    "descripcion": "El Distrito Centro Antonio Berni invita a recorrer \"Arte en trama\", una muestra colectiva que reúne obras y objetos realizados por estudiantes de la Cátedra de Pintura II de la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario (UNR), a cargo de la profesora Andrea Zuliani Belluschi.\n\nLa propuesta explora las posibilidades expresivas del mundo textil mediante la incorporación de botones, hilos, tejidos y bordados, materiales que aportan nuevas formas, texturas y sentidos a las composiciones.\n\nA través de distintas técnicas y recursos, las obras construyen un recorrido por…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=GPFLtD-r",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=75RIOhZV",
    "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama",
    "entradas": {
     "gratis": false,
@@ -43,7 +43,7 @@
    "fin": "2027-01-29",
    "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
    "descripcion": "El Centro Municipal de Distrito Centro Antonio Berni invita a recorrer la muestra fotográfica \" ¿Será que tú me conoces?\", realizada por el colectivo Miradas Cotidianas, con curaduría de Martín Toyé. \n\nLa exposición podrá visitarse en las instalaciones del distrito (Wheelwright 1486), de lunes a viernes de 8 a 18 h, hasta el 29 de enero.\n\nLa muestra reúne fotografías realizadas a partir de recorridos por distintos sectores del Distrito Centro de Rosario. A través de caminatas y observaciones de escenas cotidianas, las imágenes construyen un registro sensible de la ciudad, sus espacios, sus…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-11-27%20at%2011.41.58%20WEB.jpeg.webp?itok=qdSAN0F5",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-11-27%20at%2011.41.58%20WEB.jpeg.webp?itok=CqdmjiTk",
    "url": "https://www.rosario.gob.ar/inicio/muestra-fotografica-sera-que-tu-me-conoces",
    "entradas": {
     "gratis": false,
@@ -61,7 +61,7 @@
    "fin": "2027-02-21",
    "lugar": "Museo de Arte Decorativo Firma y Odilo Estevez, Rosario",
    "descripcion": "La sala de exposiciones del Museo Estevez presenta \"El envés de la escena, una muestra de fotografías inéditas\" del artista Gustavo Goñi, que propone una mirada singular sobre la figura humana y su representación. Inspiradas en la tradición del género de figura de la historia del arte occidental, las imágenes retoman sus convenciones para, al mismo tiempo, desafiarlas y transformarlas.\n\nA través de escenas que se construyen y se deshacen ante la cámara, Goñi explora los límites entre lo calculado y lo espontáneo, entre la apariencia y aquello que permanece oculto. La propuesta se distingue…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/El%20enves%20de%20la%20escena%20-%20Gustavo%20Go%C3%B1i.jpeg.webp?itok=DD30g9GJ",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/El%20enves%20de%20la%20escena%20-%20Gustavo%20Go%C3%B1i.jpeg.webp?itok=yNi1LNf8",
    "url": "https://www.rosario.gob.ar/inicio/el-enves-de-la-escena",
    "entradas": {
     "gratis": false,
@@ -74,12 +74,30 @@
    "id": "e12a44rc"
   },
   {
+   "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
+   "inicio": "2026-12-23",
+   "fin": "2027-01-31",
+   "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
+   "descripcion": "Les esperamos para transitar La Ruta de los Azulejos. Un recorrido que define el carácter arquitectónico de la ciudad en sus patios, zaguanes, cocinas, aljibes y fachadas que convergen en una fascinante unidad constructiva el azulejo y sus variantes.\n\nLa invitación es para observar, en el nuevo horario de verano, la belleza de este gran entramado de formas, colores y texturas, poner en valor oficios, memorias y transformaciones a la vez que vamos reconstruyendo una parte de la historia de nuestra ciudad, siempre múltiple y compleja.",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museociudad_laruta_delosazulejos_guilleturinbootello_horarioverano_0.jpg.webp?itok=iA3rGydh",
+   "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "evsjr0c"
+  },
+  {
    "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
    "inicio": "2026-12-23",
    "fin": "2027-01-31",
    "lugar": "Museo de la Memoria, Rosario",
    "descripcion": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se exhibe 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. \n\nOrganizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario colectivo, desde las primeras denuncias hasta la ampliación contemporánea de las agendas de memoria, verdad y justicia. \n\nUna retrospectiva de los 24 de marzo en Rosario.\n\nLa muestra podrá…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=hwmF0cI3",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=MlhFYMf7",
    "url": "https://www.rosario.gob.ar/inicio/50-veinticuatros.-sentidos-y-recorridos-de-las-marchas-por-memoria-verdad-y-justicia",
    "entradas": {
     "gratis": false,
@@ -97,7 +115,7 @@
    "fin": "2027-01-15",
    "lugar": "Centro Municipal de Distrito Sur \"Rosa Ziperovich\", Rosario",
    "descripcion": "El martes 15 de diciembre a las 17 hs, se inaugura la muestra “Rosario al sur”, una exposición colectiva del grupo Acuarelistas Rosarinos que podrá visitarse hasta el viernes 15 de enero de 2027.\n\nLa propuesta invita a descubrir y redescubrir el Distrito Sur de Rosario a través de la acuarela, desde las miradas y sensibilidades de diferentes artistas. Las obras retratan distintos espacios representativos del distrito, desde sus paisajes naturales y urbanos hasta su arquitectura, rincones cotidianos y lugares que forman parte del patrimonio histórico y cultural de la ciudad.\n\nA través de…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/1000540453%20%281%29_0.jpg.webp?itok=YFSvbMvZ",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/1000540453%20%281%29_0.jpg.webp?itok=mOEHnFoh",
    "url": "https://www.rosario.gob.ar/inicio/rosario-al-sur-miradas-sobre-el-paisaje-y-la-identidad-del-distrito-sur-de-rosario",
    "entradas": {
     "gratis": false,
@@ -108,24 +126,6 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "em8b282"
-  },
-  {
-   "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
-   "inicio": "2026-12-23",
-   "fin": "2027-01-31",
-   "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
-   "descripcion": "Les esperamos para transitar La Ruta de los Azulejos. Un recorrido que define el carácter arquitectónico de la ciudad en sus patios, zaguanes, cocinas, aljibes y fachadas que convergen en una fascinante unidad constructiva el azulejo y sus variantes.\n\nLa invitación es para observar, en el nuevo horario de verano, la belleza de este gran entramado de formas, colores y texturas, poner en valor oficios, memorias y transformaciones a la vez que vamos reconstruyendo una parte de la historia de nuestra ciudad, siempre múltiple y compleja.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museociudad_laruta_delosazulejos_guilleturinbootello_horarioverano_0.jpg.webp?itok=cXLnyuOL",
-   "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "evsjr0c"
   },
   {
    "titulo": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
@@ -151,7 +151,7 @@
    "fin": "2027-01-31",
    "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
    "descripcion": "El macro invita a recorrer Geolocalizados, una propuesta anual de arte participativo del Programa de Accesibilidad que reúne producciones de personas y grupos de distintos territorios, invitando a compartir sus miradas, identidades, experiencias y formas de habitar el mundo.\n\nA través de diferentes lenguajes y medios de expresión, la iniciativa busca ampliar las formas de participación y encuentro con el arte, entendiendo la accesibilidad cultural como un derecho y una práctica transformadora.\n\nEsta tercera y última exposición de 2026 reúne experiencias que dieron forma al ciclo durante el…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=wSunUdnM",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=_-A4RZmp",
    "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
    "entradas": {
     "gratis": false,
@@ -162,24 +162,6 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "e9cj4h8"
-  },
-  {
-   "titulo": "Vagón-biblioteca y vías de La Isla de los Inventos",
-   "inicio": "2026-12-23T09:00:00-03:00",
-   "fin": "2027-02-28",
-   "lugar": "La Isla de los Inventos, Rosario",
-   "descripcion": "El territorio de las vías de La Isla de los Inventos se abre al movimiento, la conversación y las lecturas entre chicos y grandes.\n\nRuedan las ruedas (con todas las RR del ferrocarril). Torres, túneles, palancas, calesita molinete, zorra a pedal: los objetos del mundo ferroviario se transforman en juegos para poner el cuerpo en acción\n\nEntre la espera y la esperanza. Todo un andén de pronto se detiene, para que te detengas, para sentir la sensación de parar el tiempo. Una tregua a la velocidad, un momento maravilloso para buscar el placer de una emoción nueva: la de ver pasar la vida y ser,…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/a_vias-isla.jpg.webp?itok=T3ZmJKgM",
-   "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Infantil y familiar",
-   "id": "el8bcyb"
   },
   {
    "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
@@ -223,7 +205,7 @@
    "fin": "2027-02-28",
    "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
    "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=eVAU9v9N",
    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
    "entradas": {
     "gratis": true,
@@ -236,12 +218,84 @@
    "id": "eiezyrx"
   },
   {
+   "titulo": "Verano en La Isla de los Inventos",
+   "inicio": "2026-12-25T17:00:00-03:00",
+   "fin": "2027-02-28",
+   "lugar": "La Isla de los Inventos, Rosario",
+   "descripcion": "Un lugar para investigar, explorar y aprender, un espacio en el cruce de las ciencias, las artes y la tecnología a través de diseños, medios y formatos. Un punto de encuentro entre chicos y grandes, Una antigua estación convertida en movimiento.\n\nEmplazada en el edificio de la antigua estación de trenes Rosario Central, abrió sus puertas en 2003 y en 2025 duplicó su espacialidad proyectándose sobre las vías.\n\nJunto a La Granja de la Infancia y El Jardín de los Niños, integra el proyecto Tríptico de la Infancia, un modo de pensar la ciudad a través de la creación de tres espacios públicos…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-verano_0.jpg.webp?itok=HIOagCUx",
+   "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Infantil",
+   "publico": "Infantil y familiar",
+   "id": "ewi7o3q"
+  },
+  {
+   "titulo": "Nochecitas en El Jardín de los Niños",
+   "inicio": "2026-12-25T18:00:00-03:00",
+   "fin": "2027-02-28",
+   "lugar": "El Jardín de los Niños, Rosario",
+   "descripcion": "Un parque como homenaje a la imaginación y a la creación. Un paseo para todas las edades con estallidos de color, espacios de belleza y juegos que desafían los sentidos. \nNo separa cuerpo y mente ni pensamiento de acción. Ofrece aventuras, misterios, construcciones y poesía.\n\nAbrió sus puertas en 2001 con la renovación integral del predio de 35.000 m2 y el reciclado de los antiguos edificios.\n\nJunto a La Granja de la Infancia y La Isla de los inventos, integra el proyecto Tríptico de la Infancia, un modo de pensar la ciudad a través de la creación de tres espacios públicos para el juego y la…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_verano-jardin.jpg.webp?itok=kpQhPKDh",
+   "url": "https://www.rosario.gob.ar/inicio/nochecitas-en-el-jardin-de-los-ninos",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/nochecitas-en-el-jardin-de-los-ninos",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Infantil",
+   "publico": "Infantil y familiar",
+   "id": "elb2rmo"
+  },
+  {
+   "titulo": "El río, la luna y el riel en La Isla de los Inventos",
+   "inicio": "2026-12-25T20:30:00-03:00",
+   "fin": "2027-02-28",
+   "lugar": "La Isla de los Inventos, Rosario",
+   "descripcion": "Durante este verano, los vagones, las vías y la Calle de la Celebración se encienden con propuestas especiales al final de cada jornada.\n\nToda la Isla. Y además... más!\n\nLos viernes: Veladas de juegos de mesa. Con amigos o en familia.... Armá equipo y vení\n\nLos sábados: ¡Vamos las bandas!. Toca la generación que nació con la Isla + teloneros destacados. En la calle de la celebración.\n\nLos domingos: Cine sobre las vías. La Random de El Cairo a la luz de la luna. Traé tu reposera, acá hacemos el pochoclo.\n\nEn caso de lluvia se suspende sólo la programación prevista desde las 20.30 hs. |25 de…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-verano.jpg.webp?itok=D_1Uc-2d",
+   "url": "https://www.rosario.gob.ar/inicio/el-rio-la-luna-y-el-riel-en-la-isla-de-los-inventos",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/el-rio-la-luna-y-el-riel-en-la-isla-de-los-inventos",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Infantil",
+   "publico": "Familiar",
+   "id": "egz9se5"
+  },
+  {
+   "titulo": "Veladas de juegos de mesa en diciembre",
+   "inicio": "2026-12-25T23:30:00-03:00",
+   "fin": "",
+   "lugar": "La Isla de los Inventos, Rosario",
+   "descripcion": "Con amigos o en familia... armá equipo y vení!\n\nLa Isla te espera con un gran menú de los juegos que se te ocurran y muchos más!\n\nCon la participación de Club de Juegos Rosario.\n\nMás información en Instagram y Facebook.",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-juegos.jpg.webp?itok=kYGJPpq6",
+   "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-diciembre",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-diciembre",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Infantil",
+   "publico": "Familiar",
+   "id": "eml3flh"
+  },
+  {
    "titulo": "Recital de Los Palmeras",
    "inicio": "2026-12-26T20:00:00-03:00",
    "fin": "",
    "lugar": "Cultural Fontanarrosa, Rosario",
    "descripcion": "En el festejo de su 8vo aniversario, Comunidad Fan vuelve a transmitir en vivo desde la explanada en el Cultural Fontanarrosa para presentar un show de Los Palmeras.\n\nDesde el nacimiento en diciembre de 2018, Comunidad Fan ha transitado un camino de crecimiento sostenido, consolidando una propuesta cercana a su audiencia a través de su programación, su presencia en el dial (FM 105.1), sus transmisiones en vivo, su agenda y sus eventos. A lo largo de estos ocho años, el medio logró construir un espacio compartido de música, actualidad y encuentro que hoy sigue sumando oyentes y seguidores.…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/DSC_9968.JPG.jpeg.webp?itok=0ZO6fwid",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/DSC_9968.JPG.jpeg.webp?itok=k2VVc0dD",
    "url": "https://www.rosario.gob.ar/inicio/recital-de-los-palmeras-0",
    "entradas": {
     "gratis": true,
@@ -259,7 +313,7 @@
    "fin": "2027-01-27",
    "lugar": "Rosario",
    "descripcion": "Una propuesta de recorridos temáticos por espacios culturales y patrimoniales de la ciudad, destinada a personas adultas mayores y se enmarca en el Plan Mil 65. \n\nLa iniciativa se desarrolla a través de recorridos en grupo, priorizando además del acceso cultural, la construcción de grupalidad y de vínculos comunitarios. \n\nLa edición verano propone habitar el espacio público, recorriendo, conociendo y generando el encuentro y el diálogo, promoviendo el disfrute de las noches de verano en la ciudad. Cada circuito parte de una plaza o parque como punto de encuentro, poniendo en valor su…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museo-de-la-ciudad.png.webp?itok=36LIbiTb",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museo-de-la-ciudad.png.webp?itok=eOMvG4Kc",
    "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-anos-edicion-verano-2027",
    "entradas": {
     "gratis": true,
@@ -270,24 +324,6 @@
    "genero": "Otros",
    "publico": "Todo público",
    "id": "e1nb8ib2"
-  },
-  {
-   "titulo": "Muestra de arte urbano Confluencia en el Galpón 11",
-   "inicio": "2027-01-07",
-   "fin": "2027-01-30",
-   "lugar": "Galpón 11, Rosario",
-   "descripcion": "Confluencia es un laboratorio de cultura urbana donde el muralismo y la música dialogan en una construcción colectiva.\nDel 11 al 16 de noviembre de 2026, más de 40 artistas locales intervinieron los muros de este subsuelo. \nLa identidad musical de nuestra ciudad, el encuentro, el paisaje urbano y el Río Paraná inspiraron las obras de esta galería. \n\nEste proyecto está impulsado por el Programa de Arte Urbano y el Galpón 11 de la Municipalidad de Rosario.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/GF1_8407.jpg.webp?itok=EvPbhSgw",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-de-arte-urbano-confluencia-en-el-galpon-11",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-de-arte-urbano-confluencia-en-el-galpon-11",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "e1jn0gfd"
   },
   {
    "titulo": "Visitas a la muestra RosariGarcía",
@@ -308,12 +344,30 @@
    "id": "e13bsbv"
   },
   {
+   "titulo": "Muestra de arte urbano Confluencia en el Galpón 11",
+   "inicio": "2027-01-07",
+   "fin": "2027-01-30",
+   "lugar": "Galpón 11, Rosario",
+   "descripcion": "Confluencia es un laboratorio de cultura urbana donde el muralismo y la música dialogan en una construcción colectiva.\nDel 11 al 16 de noviembre de 2026, más de 40 artistas locales intervinieron los muros de este subsuelo. \nLa identidad musical de nuestra ciudad, el encuentro, el paisaje urbano y el Río Paraná inspiraron las obras de esta galería. \n\nEste proyecto está impulsado por el Programa de Arte Urbano y el Galpón 11 de la Municipalidad de Rosario.",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/GF1_8407.jpg.webp?itok=EvPbhSgw",
+   "url": "https://www.rosario.gob.ar/inicio/muestra-de-arte-urbano-confluencia-en-el-galpon-11",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/muestra-de-arte-urbano-confluencia-en-el-galpon-11",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Música",
+   "publico": "Todo público",
+   "id": "e1jn0gfd"
+  },
+  {
    "titulo": "Imaginar la ciudad. Muestra lúdica de Francesco Tonucci en Casa de Cultura del Barrio Alvear",
    "inicio": "2027-01-07T17:00:00-03:00",
    "fin": "2027-02-26",
    "lugar": "Casa de Cultura Barrio Alvear, Rosario",
    "descripcion": "Regresa a Rosario la muestra lúdica Imaginar la ciudad, de Francesco Tonucci (Frato), con apertura el viernes 19 de diciembre a las 17 h (con horario extendido hasta las 21 h) en la Casa de Cultura Barrio Alvear (Lett 4253). A través del juego y la mirada de las infancias, la propuesta invita a recorrer y repensar los espacios urbanos, la convivencia y el derecho a soñar la ciudad.\n\nTras su apertura de diciembre, la exhibición podrá visitarse desde el 6 de enero hasta el 27 de febrero en los siguientes días y horarios:\n\nInauguración: sábado 19 de diciembre, de 17 a 21 h.\nDías y horarios…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Muestra-imaginar-la-ciudad-Tonucci.png.webp?itok=_2BxM_47",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Muestra-imaginar-la-ciudad-Tonucci.png.webp?itok=AIwEwZws",
    "url": "https://www.rosario.gob.ar/inicio/imaginar-la-ciudad-muestra-ludica-de-francesco-tonucci",
    "entradas": {
     "gratis": false,
