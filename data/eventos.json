@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:03:35.657Z",
+ "actualizado": "2026-12-26T15:23:44.881Z",
  "eventos": [
   {
    "titulo": "EXPERIMENTAL. Museo de Ciencias en Movimiento",
@@ -7,7 +7,7 @@
    "fin": "2027-01-28",
    "lugar": "Complejo Astronómico Municipal, Rosario",
    "descripcion": "Experimental es una invitación a recorrer los territorios de las ciencias, mundos inacabados, interactivos y dinámicos, de fronteras borrosas, envueltos en procesos de incesante construcción, diálogo, posicionamiento y validación. \n\nEs ciencia en juego, exploración que sale al encuentro de la filosofía, las tecnologías y las artes; donde los aprendizajes tienen a la curiosidad como brújula y nos llevan por los caminos del tiempo, recuperando el asombro de otras épocas y promoviendo la fascinación ante los nuevos descubrimientos. \n\nEs ciencia para participar, para diseñar nuevas formas de…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/WhatsApp%20Image%202026-02-03%20at%2012.58.02.jpeg.webp?itok=CAnjIf8p",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/WhatsApp%20Image%202026-02-03%20at%2012.58.02.jpeg.webp?itok=GHGCKshi",
    "url": "https://www.rosario.gob.ar/inicio/experimental.-museo-de-ciencias-en-movimiento",
    "entradas": {
     "gratis": false,
@@ -18,42 +18,6 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "e19e5994"
-  },
-  {
-   "titulo": "Muestra colectiva \"Arte en trama\"",
-   "inicio": "2026-12-23",
-   "fin": "2026-12-29",
-   "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
-   "descripcion": "El Distrito Centro Antonio Berni invita a recorrer \"Arte en trama\", una muestra colectiva que reúne obras y objetos realizados por estudiantes de la Cátedra de Pintura II de la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario (UNR), a cargo de la profesora Andrea Zuliani Belluschi.\n\nLa propuesta explora las posibilidades expresivas del mundo textil mediante la incorporación de botones, hilos, tejidos y bordados, materiales que aportan nuevas formas, texturas y sentidos a las composiciones.\n\nA través de distintas técnicas y recursos, las obras construyen un recorrido por…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=75RIOhZV",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "etjucc4"
-  },
-  {
-   "titulo": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-   "inicio": "2026-12-23",
-   "fin": "2027-01-29",
-   "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
-   "descripcion": "El Centro Municipal de Distrito Centro Antonio Berni invita a recorrer la muestra fotográfica \" ¿Será que tú me conoces?\", realizada por el colectivo Miradas Cotidianas, con curaduría de Martín Toyé. \n\nLa exposición podrá visitarse en las instalaciones del distrito (Wheelwright 1486), de lunes a viernes de 8 a 18 h, hasta el 29 de enero.\n\nLa muestra reúne fotografías realizadas a partir de recorridos por distintos sectores del Distrito Centro de Rosario. A través de caminatas y observaciones de escenas cotidianas, las imágenes construyen un registro sensible de la ciudad, sus espacios, sus…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-11-27%20at%2011.41.58%20WEB.jpeg.webp?itok=CqdmjiTk",
-   "url": "https://www.rosario.gob.ar/inicio/muestra-fotografica-sera-que-tu-me-conoces",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/muestra-fotografica-sera-que-tu-me-conoces",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "eslb7ei"
   },
   {
    "titulo": "El envés de la escena",
@@ -74,30 +38,12 @@
    "id": "e12a44rc"
   },
   {
-   "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
-   "inicio": "2026-12-23",
-   "fin": "2027-01-31",
-   "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
-   "descripcion": "Les esperamos para transitar La Ruta de los Azulejos. Un recorrido que define el carácter arquitectónico de la ciudad en sus patios, zaguanes, cocinas, aljibes y fachadas que convergen en una fascinante unidad constructiva el azulejo y sus variantes.\n\nLa invitación es para observar, en el nuevo horario de verano, la belleza de este gran entramado de formas, colores y texturas, poner en valor oficios, memorias y transformaciones a la vez que vamos reconstruyendo una parte de la historia de nuestra ciudad, siempre múltiple y compleja.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museociudad_laruta_delosazulejos_guilleturinbootello_horarioverano_0.jpg.webp?itok=iA3rGydh",
-   "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "evsjr0c"
-  },
-  {
    "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
    "inicio": "2026-12-23",
    "fin": "2027-01-31",
    "lugar": "Museo de la Memoria, Rosario",
    "descripcion": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se exhibe 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. \n\nOrganizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario colectivo, desde las primeras denuncias hasta la ampliación contemporánea de las agendas de memoria, verdad y justicia. \n\nUna retrospectiva de los 24 de marzo en Rosario.\n\nLa muestra podrá…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=MlhFYMf7",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=hwmF0cI3",
    "url": "https://www.rosario.gob.ar/inicio/50-veinticuatros.-sentidos-y-recorridos-de-las-marchas-por-memoria-verdad-y-justicia",
    "entradas": {
     "gratis": false,
@@ -126,6 +72,24 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "em8b282"
+  },
+  {
+   "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
+   "inicio": "2026-12-23",
+   "fin": "2027-01-31",
+   "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
+   "descripcion": "Les esperamos para transitar La Ruta de los Azulejos. Un recorrido que define el carácter arquitectónico de la ciudad en sus patios, zaguanes, cocinas, aljibes y fachadas que convergen en una fascinante unidad constructiva el azulejo y sus variantes.\n\nLa invitación es para observar, en el nuevo horario de verano, la belleza de este gran entramado de formas, colores y texturas, poner en valor oficios, memorias y transformaciones a la vez que vamos reconstruyendo una parte de la historia de nuestra ciudad, siempre múltiple y compleja.",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museociudad_laruta_delosazulejos_guilleturinbootello_horarioverano_0.jpg.webp?itok=iA3rGydh",
+   "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "evsjr0c"
   },
   {
    "titulo": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
@@ -164,6 +128,42 @@
    "id": "e9cj4h8"
   },
   {
+   "titulo": "Muestra colectiva \"Arte en trama\"",
+   "inicio": "2026-12-23",
+   "fin": "2026-12-29",
+   "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
+   "descripcion": "El Distrito Centro Antonio Berni invita a recorrer \"Arte en trama\", una muestra colectiva que reúne obras y objetos realizados por estudiantes de la Cátedra de Pintura II de la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario (UNR), a cargo de la profesora Andrea Zuliani Belluschi.\n\nLa propuesta explora las posibilidades expresivas del mundo textil mediante la incorporación de botones, hilos, tejidos y bordados, materiales que aportan nuevas formas, texturas y sentidos a las composiciones.\n\nA través de distintas técnicas y recursos, las obras construyen un recorrido por…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=75RIOhZV",
+   "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "etjucc4"
+  },
+  {
+   "titulo": "Muestra fotográfica \"¿Será que tu me conoces?\"",
+   "inicio": "2026-12-23",
+   "fin": "2027-01-29",
+   "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
+   "descripcion": "El Centro Municipal de Distrito Centro Antonio Berni invita a recorrer la muestra fotográfica \" ¿Será que tú me conoces?\", realizada por el colectivo Miradas Cotidianas, con curaduría de Martín Toyé. \n\nLa exposición podrá visitarse en las instalaciones del distrito (Wheelwright 1486), de lunes a viernes de 8 a 18 h, hasta el 29 de enero.\n\nLa muestra reúne fotografías realizadas a partir de recorridos por distintos sectores del Distrito Centro de Rosario. A través de caminatas y observaciones de escenas cotidianas, las imágenes construyen un registro sensible de la ciudad, sus espacios, sus…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-11-27%20at%2011.41.58%20WEB.jpeg.webp?itok=qdSAN0F5",
+   "url": "https://www.rosario.gob.ar/inicio/muestra-fotografica-sera-que-tu-me-conoces",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/muestra-fotografica-sera-que-tu-me-conoces",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "eslb7ei"
+  },
+  {
    "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
    "inicio": "2026-12-23T13:30:00-03:00",
    "fin": "2027-02-05",
@@ -187,7 +187,7 @@
    "fin": "2027-02-28",
    "lugar": "La Granja de la Infancia, Rosario",
    "descripcion": "Un territorio de encuentro y convivencia para cultivar una poética de la calidad de vida.\nUn paseo en la ciudad donde llenarse de verde, correr, saltar y trepar, descubrir oficios y experiencias, pensar con las manos e imaginar lo que vendrá. Una granja donde todo palpita, produce vida, crece y se transforma.\n\nEste predio de 5 hectáreas era una planta de tratamiento de residuos que fue recuperada en el año 1999 para crear un espacio público destinado al juego, el encuentro y los aprendizajes.\n\nJunto a El Jardín de los Niños y La Isla de los inventos, integra el proyecto Tríptico de la…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_verano-granja.jpg.webp?itok=e53ERLqC",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_verano-granja.jpg.webp?itok=zpe8Pp01",
    "url": "https://www.rosario.gob.ar/inicio/mananitas-en-la-granja-de-la-infancia",
    "entradas": {
     "gratis": false,
@@ -272,22 +272,22 @@
    "id": "egz9se5"
   },
   {
-   "titulo": "Veladas de juegos de mesa en diciembre",
-   "inicio": "2026-12-25T23:30:00-03:00",
+   "titulo": "Fiesta en la calle de La Vigil en Alem y Gaboto",
+   "inicio": "2026-12-26T19:00:00-03:00",
    "fin": "",
-   "lugar": "La Isla de los Inventos, Rosario",
-   "descripcion": "Con amigos o en familia... armá equipo y vení!\n\nLa Isla te espera con un gran menú de los juegos que se te ocurran y muchos más!\n\nCon la participación de Club de Juegos Rosario.\n\nMás información en Instagram y Facebook.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-juegos.jpg.webp?itok=kYGJPpq6",
-   "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-diciembre",
+   "lugar": "Rosario",
+   "descripcion": "El sábado 26 de de diciembre desde las 19 hs en Alem y Gaboto se realizará el cierre de año de La Vigil en Alem y Gaboto.\n\nEntrada gratuita. Se suspende en caso de lluvia.\n\nDa inicio un show de circo de compañía oniria, Duo explosivo 🎪 para chicxs y grandes\n🔥Encienden los tambores @madrugadacandombe\n🔥Se suman a tocar @secuenciados_\n🔥Bailamos al ritmo de @una_cimarrona\n🔥 Y cerramos esta noche épica con @girdaylosdelalba 💃🏽\n\n🎤Conduce este fechón @lackiie.ray17\n\n▬ Con Entrada #Libre y #Gratuita y esmerado servicio de buffet 😎\n\nLa calle como escenario, la alegría como respuesta ❤️\n¡Nos…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Fiesta%20en%20La%20Vigil.png.webp?itok=Z7bEUuvC",
+   "url": "https://www.rosario.gob.ar/inicio/index.php/fiesta-en-la-calle-de-la-vigil-en-alem-y-gaboto",
    "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-diciembre",
-    "texto": "Consultar en la página oficial de la agenda municipal"
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/index.php/fiesta-en-la-calle-de-la-vigil-en-alem-y-gaboto",
+    "texto": "Entrada libre y gratuita"
    },
    "fuente": "Agenda Municipal de Rosario",
-   "genero": "Infantil",
-   "publico": "Familiar",
-   "id": "eml3flh"
+   "genero": "Música",
+   "publico": "Todo público",
+   "id": "e140ntt1"
   },
   {
    "titulo": "Recital de Los Palmeras",
@@ -308,12 +308,30 @@
    "id": "e37qm82"
   },
   {
+   "titulo": "Vamos las Bandas! en diciembre",
+   "inicio": "2026-12-26T23:30:00-03:00",
+   "fin": "",
+   "lugar": "La Isla de los Inventos, Rosario",
+   "descripcion": "Toca la generación que nació con la Isla + teloneros destacados.\n\nProgramación:\nNoche 1 - 5 de diciembre\n\nAmbulantes\nAurico\nSuave lomito\n\nNoche 2 - 12 de diciembre\n\nJuan Quintero\nEnsamble estudiantil 4to A/C Nigelia Soria\nCKCK\n\nNoche 3 - 19 de diciembre\n\nMercedes Borrell\nCarlos Aguirre\nTunisia\n\nNoche 4 - 26 de diciembre\n\nLos Románticos del Paraná\nChula Suleimen\nCalabaza\n\nEscenario en La Calle de la Celebración, ingreso por calle Schiffner (dentro del Parque)| Se suspende en caso de lluvia.\n\nMás información en: Instagram y Facebook",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
+   "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Música",
+   "publico": "Jóvenes",
+   "id": "erpqwp9"
+  },
+  {
    "titulo": "Circuitos culturales + 65 años | Edición verano 2027",
    "inicio": "2027-01-06",
    "fin": "2027-01-27",
    "lugar": "Rosario",
    "descripcion": "Una propuesta de recorridos temáticos por espacios culturales y patrimoniales de la ciudad, destinada a personas adultas mayores y se enmarca en el Plan Mil 65. \n\nLa iniciativa se desarrolla a través de recorridos en grupo, priorizando además del acceso cultural, la construcción de grupalidad y de vínculos comunitarios. \n\nLa edición verano propone habitar el espacio público, recorriendo, conociendo y generando el encuentro y el diálogo, promoviendo el disfrute de las noches de verano en la ciudad. Cada circuito parte de una plaza o parque como punto de encuentro, poniendo en valor su…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museo-de-la-ciudad.png.webp?itok=eOMvG4Kc",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museo-de-la-ciudad.png.webp?itok=36LIbiTb",
    "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-anos-edicion-verano-2027",
    "entradas": {
     "gratis": true,
@@ -324,24 +342,6 @@
    "genero": "Otros",
    "publico": "Todo público",
    "id": "e1nb8ib2"
-  },
-  {
-   "titulo": "Visitas a la muestra RosariGarcía",
-   "inicio": "2027-01-07",
-   "fin": "2027-01-30",
-   "lugar": "Galpón 11, Rosario",
-   "descripcion": "La muestra propone un recorrido fotográfico y audiovisual sobre las visitas y el vínculo de Charly García con la ciudad de Rosario. La misma podrá visitarse los fines de semana y feriados. La propuesta incluye también activaciones especiales, charlas, shows en vivo y djsets junto al río.\n\nRosariGarcía es un homenaje y un viaje de cuatro décadas. El recorrido se compone de registros realizados por fotógrafos profesionales y fotografías caseras nunca vistas, afiches de conciertos y videos filmados en camarines, bares, teatros y estadios de nuestra ciudad. Un registro temporal y geográfico de…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/CHARLY%20GARCIA%2004%202003%20-%20%20FOTO%20CELINA%20MUTTI%20LOVERA_0.jpg.webp?itok=LjutLkWe",
-   "url": "https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Música",
-   "publico": "Todo público",
-   "id": "e13bsbv"
   },
   {
    "titulo": "Muestra de arte urbano Confluencia en el Galpón 11",
@@ -360,6 +360,24 @@
    "genero": "Música",
    "publico": "Todo público",
    "id": "e1jn0gfd"
+  },
+  {
+   "titulo": "Visitas a la muestra RosariGarcía",
+   "inicio": "2027-01-07",
+   "fin": "2027-01-30",
+   "lugar": "Galpón 11, Rosario",
+   "descripcion": "La muestra propone un recorrido fotográfico y audiovisual sobre las visitas y el vínculo de Charly García con la ciudad de Rosario. La misma podrá visitarse los fines de semana y feriados. La propuesta incluye también activaciones especiales, charlas, shows en vivo y djsets junto al río.\n\nRosariGarcía es un homenaje y un viaje de cuatro décadas. El recorrido se compone de registros realizados por fotógrafos profesionales y fotografías caseras nunca vistas, afiches de conciertos y videos filmados en camarines, bares, teatros y estadios de nuestra ciudad. Un registro temporal y geográfico de…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/CHARLY%20GARCIA%2004%202003%20-%20%20FOTO%20CELINA%20MUTTI%20LOVERA_0.jpg.webp?itok=Mzo_tSdc",
+   "url": "https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Música",
+   "publico": "Todo público",
+   "id": "e13bsbv"
   },
   {
    "titulo": "Imaginar la ciudad. Muestra lúdica de Francesco Tonucci en Casa de Cultura del Barrio Alvear",
@@ -385,7 +403,7 @@
    "fin": "2027-01-31",
    "lugar": "Rosario",
    "descripcion": "El festival de la ciudad\nTres días con propuestas que abarcan desde cumbia, rock y pop e incluye una grilla con artistas locales y nacionales en tres escenarios en simultáneo: escenario Anfi, escenario Parque y escenario Electrónica. Todo esto en el Parque Urquiza y el Anfiteatro Humberto Nito. \n\nLa programación incluye música, ferias, actividades lúdicas y una amplia oferta gastronómica con foodtrucks. \n\nLine up\nDurante las tres jornadas, las propuestas se distribuirán en 3 escenarios: el Anfiteatro Municipal Humberto de Nito, con capacidad limitada, y dos escenarios más dentro del predio…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/faro.jpg.webp?itok=cR-9cfJu",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/faro.jpg.webp?itok=QeQrexWw",
    "url": "https://www.rosario.gob.ar/inicio/festival-faro-2027",
    "entradas": {
     "gratis": true,
