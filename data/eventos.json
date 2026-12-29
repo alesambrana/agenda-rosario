@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-28T19:33:02.807Z",
+ "actualizado": "2026-12-29T16:51:52.990Z",
  "eventos": [
   {
    "titulo": "Muestra colectiva \"Arte en trama\"",
-   "inicio": "2026-12-23",
-   "fin": "2026-12-29",
+   "inicio": "2026-12-29",
+   "fin": "",
    "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
    "descripcion": "El Distrito Centro Antonio Berni invita a recorrer \"Arte en trama\", una muestra colectiva que reúne obras y objetos realizados por estudiantes de la Cátedra de Pintura II de la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario (UNR), a cargo de la profesora Andrea Zuliani Belluschi.\n\nLa propuesta explora las posibilidades expresivas del mundo textil mediante la incorporación de botones, hilos, tejidos y bordados, materiales que aportan nuevas formas, texturas y sentidos a las composiciones.\n\nA través de distintas técnicas y recursos, las obras construyen un recorrido por…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=GPFLtD-r",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=75RIOhZV",
    "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama",
    "entradas": {
     "gratis": false,
@@ -17,11 +17,11 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "etjucc4"
+   "id": "etjucca"
   },
   {
    "titulo": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-   "inicio": "2026-12-23",
+   "inicio": "2026-12-29",
    "fin": "2027-01-29",
    "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\", Rosario",
    "descripcion": "El Centro Municipal de Distrito Centro Antonio Berni invita a recorrer la muestra fotográfica \" ¿Será que tú me conoces?\", realizada por el colectivo Miradas Cotidianas, con curaduría de Martín Toyé. \n\nLa exposición podrá visitarse en las instalaciones del distrito (Wheelwright 1486), de lunes a viernes de 8 a 18 h, hasta el 29 de enero.\n\nLa muestra reúne fotografías realizadas a partir de recorridos por distintos sectores del Distrito Centro de Rosario. A través de caminatas y observaciones de escenas cotidianas, las imágenes construyen un registro sensible de la ciudad, sus espacios, sus…",
@@ -35,29 +35,11 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "eslb7ei"
-  },
-  {
-   "titulo": "Rosario al sur: miradas sobre el paisaje y la identidad del Distrito Sur de Rosario",
-   "inicio": "2026-12-23",
-   "fin": "2027-01-15",
-   "lugar": "Centro Municipal de Distrito Sur \"Rosa Ziperovich\", Rosario",
-   "descripcion": "El martes 15 de diciembre a las 17 hs, se inaugura la muestra “Rosario al sur”, una exposición colectiva del grupo Acuarelistas Rosarinos que podrá visitarse hasta el viernes 15 de enero de 2027.\n\nLa propuesta invita a descubrir y redescubrir el Distrito Sur de Rosario a través de la acuarela, desde las miradas y sensibilidades de diferentes artistas. Las obras retratan distintos espacios representativos del distrito, desde sus paisajes naturales y urbanos hasta su arquitectura, rincones cotidianos y lugares que forman parte del patrimonio histórico y cultural de la ciudad.\n\nA través de…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/1000540453%20%281%29_0.jpg.webp?itok=YFSvbMvZ",
-   "url": "https://www.rosario.gob.ar/inicio/rosario-al-sur-miradas-sobre-el-paisaje-y-la-identidad-del-distrito-sur-de-rosario",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/rosario-al-sur-miradas-sobre-el-paisaje-y-la-identidad-del-distrito-sur-de-rosario",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "em8b282"
+   "id": "eslb7eo"
   },
   {
    "titulo": "El envés de la escena",
-   "inicio": "2026-12-23",
+   "inicio": "2026-12-29",
    "fin": "2027-02-21",
    "lugar": "Museo de Arte Decorativo Firma y Odilo Estevez, Rosario",
    "descripcion": "La sala de exposiciones del Museo Estevez presenta \"El envés de la escena, una muestra de fotografías inéditas\" del artista Gustavo Goñi, que propone una mirada singular sobre la figura humana y su representación. Inspiradas en la tradición del género de figura de la historia del arte occidental, las imágenes retoman sus convenciones para, al mismo tiempo, desafiarlas y transformarlas.\n\nA través de escenas que se construyen y se deshacen ante la cámara, Goñi explora los límites entre lo calculado y lo espontáneo, entre la apariencia y aquello que permanece oculto. La propuesta se distingue…",
@@ -71,11 +53,29 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "e12a44rc"
+   "id": "e12a44ri"
+  },
+  {
+   "titulo": "Rosario al sur: miradas sobre el paisaje y la identidad del Distrito Sur de Rosario",
+   "inicio": "2026-12-29",
+   "fin": "2027-01-15",
+   "lugar": "Centro Municipal de Distrito Sur \"Rosa Ziperovich\", Rosario",
+   "descripcion": "El martes 15 de diciembre a las 17 hs, se inaugura la muestra “Rosario al sur”, una exposición colectiva del grupo Acuarelistas Rosarinos que podrá visitarse hasta el viernes 15 de enero de 2027.\n\nLa propuesta invita a descubrir y redescubrir el Distrito Sur de Rosario a través de la acuarela, desde las miradas y sensibilidades de diferentes artistas. Las obras retratan distintos espacios representativos del distrito, desde sus paisajes naturales y urbanos hasta su arquitectura, rincones cotidianos y lugares que forman parte del patrimonio histórico y cultural de la ciudad.\n\nA través de…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/1000540453%20%281%29_0.jpg.webp?itok=mOEHnFoh",
+   "url": "https://www.rosario.gob.ar/inicio/rosario-al-sur-miradas-sobre-el-paisaje-y-la-identidad-del-distrito-sur-de-rosario",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/rosario-al-sur-miradas-sobre-el-paisaje-y-la-identidad-del-distrito-sur-de-rosario",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "em8b288"
   },
   {
    "titulo": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
-   "inicio": "2026-12-23",
+   "inicio": "2026-12-29",
    "fin": "2027-01-31",
    "lugar": "Museo de la Ciudad Wladimir Mikielievich, Rosario",
    "descripcion": "Les esperamos para transitar La Ruta de los Azulejos. Un recorrido que define el carácter arquitectónico de la ciudad en sus patios, zaguanes, cocinas, aljibes y fachadas que convergen en una fascinante unidad constructiva el azulejo y sus variantes.\n\nLa invitación es para observar, en el nuevo horario de verano, la belleza de este gran entramado de formas, colores y texturas, poner en valor oficios, memorias y transformaciones a la vez que vamos reconstruyendo una parte de la historia de nuestra ciudad, siempre múltiple y compleja.",
@@ -89,11 +89,11 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "evsjr0c"
+   "id": "evsjr0i"
   },
   {
    "titulo": "50 veinticuatros. Sentidos y recorridos de las marchas por memoria, verdad y justicia",
-   "inicio": "2026-12-23",
+   "inicio": "2026-12-29",
    "fin": "2027-01-31",
    "lugar": "Museo de la Memoria, Rosario",
    "descripcion": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se exhibe 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. \n\nOrganizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario colectivo, desde las primeras denuncias hasta la ampliación contemporánea de las agendas de memoria, verdad y justicia. \n\nUna retrospectiva de los 24 de marzo en Rosario.\n\nLa muestra podrá…",
@@ -107,61 +107,7 @@
    "fuente": "Agenda Municipal de Rosario",
    "genero": "Artes visuales",
    "publico": "Todo público",
-   "id": "emlh15i"
-  },
-  {
-   "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
-   "inicio": "2026-12-23T13:30:00-03:00",
-   "fin": "2027-02-05",
-   "lugar": "Biblioteca Argentina Dr. Juan Álvarez, Rosario",
-   "descripcion": "En el hall de la planta baja de la Biblioteca Argentina Dr. Juan Álvarez se encuentra exhibida la muestra “Balcarce 681” para vivir la experiencia de recorrer la historia de una serie de fotografías inéditas tomadas al músico Rodolfo (Fito) Páez por el fotógrafo Alejandro Lamas y publicadas en el n.° 10 de la revista “Risario” en marzo de 1983. Las fotos fueron captadas en su casa, ubicada en esa dirección en Rosario. Con entrada libre y gratuita.\n\nLa muestra se compone de fotografías en blanco y negro de película de rollo captadas por el fotógrafo Alejandro Lamas. En su mayoría fueron…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=r1aK6Lvc",
-   "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "e1h917mq"
-  },
-  {
-   "titulo": "Emergentes 2026 en el CEC",
-   "inicio": "2026-12-25",
-   "fin": "2027-02-28",
-   "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
-   "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=eVAU9v9N",
-   "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
-   "entradas": {
-    "gratis": true,
-    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
-    "texto": "Entrada libre y gratuita"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "eiezyrx"
-  },
-  {
-   "titulo": "Geolocalizados. Una invitación a descubrir otras miradas, experiencias y formas de vincularse con el arte",
-   "inicio": "2026-12-29",
-   "fin": "2027-01-31",
-   "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
-   "descripcion": "El macro invita a recorrer Geolocalizados, una propuesta anual de arte participativo del Programa de Accesibilidad que reúne producciones de personas y grupos de distintos territorios, invitando a compartir sus miradas, identidades, experiencias y formas de habitar el mundo.\n\nA través de diferentes lenguajes y medios de expresión, la iniciativa busca ampliar las formas de participación y encuentro con el arte, entendiendo la accesibilidad cultural como un derecho y una práctica transformadora.\n\nEsta tercera y última exposición de 2026 reúne experiencias que dieron forma al ciclo durante el…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=wSunUdnM",
-   "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
-   "entradas": {
-    "gratis": false,
-    "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
-    "texto": "Consultar en la página oficial de la agenda municipal"
-   },
-   "fuente": "Agenda Municipal de Rosario",
-   "genero": "Artes visuales",
-   "publico": "Todo público",
-   "id": "e9cj4he"
+   "id": "emlh15o"
   },
   {
    "titulo": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
@@ -182,6 +128,60 @@
    "id": "e1wja7p2"
   },
   {
+   "titulo": "Geolocalizados. Una invitación a descubrir otras miradas, experiencias y formas de vincularse con el arte",
+   "inicio": "2026-12-29",
+   "fin": "2027-01-31",
+   "lugar": "Museo de Arte Contemporáneo Rosario (MACRO), Rosario",
+   "descripcion": "El macro invita a recorrer Geolocalizados, una propuesta anual de arte participativo del Programa de Accesibilidad que reúne producciones de personas y grupos de distintos territorios, invitando a compartir sus miradas, identidades, experiencias y formas de habitar el mundo.\n\nA través de diferentes lenguajes y medios de expresión, la iniciativa busca ampliar las formas de participación y encuentro con el arte, entendiendo la accesibilidad cultural como un derecho y una práctica transformadora.\n\nEsta tercera y última exposición de 2026 reúne experiencias que dieron forma al ciclo durante el…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=wSunUdnM",
+   "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
+   "entradas": {
+    "gratis": false,
+    "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el",
+    "texto": "Consultar en la página oficial de la agenda municipal"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "e9cj4he"
+  },
+  {
+   "titulo": "Vagón-biblioteca y vías de La Isla de los Inventos",
+   "inicio": "2026-12-29T09:00:00-03:00",
+   "fin": "2027-02-28",
+   "lugar": "La Isla de los Inventos, Rosario",
+   "descripcion": "El territorio de las vías de La Isla de los Inventos se abre al movimiento, la conversación y las lecturas entre chicos y grandes.\n\nRuedan las ruedas (con todas las RR del ferrocarril). Torres, túneles, palancas, calesita molinete, zorra a pedal: los objetos del mundo ferroviario se transforman en juegos para poner el cuerpo en acción\n\nEntre la espera y la esperanza. Todo un andén de pronto se detiene, para que te detengas, para sentir la sensación de parar el tiempo. Una tregua a la velocidad, un momento maravilloso para buscar el placer de una emoción nueva: la de ver pasar la vida y ser,…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/a_vias-isla.jpg.webp?itok=T3ZmJKgM",
+   "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos",
+    "texto": "Entrada libre y gratuita"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Infantil",
+   "publico": "Infantil y familiar",
+   "id": "el8bcyh"
+  },
+  {
+   "titulo": "\"Balcarce 681\": muestra de fotografías inéditas tomadas a Fito Páez en su casa de Rosario",
+   "inicio": "2026-12-29T13:30:00-03:00",
+   "fin": "2027-02-05",
+   "lugar": "Biblioteca Argentina Dr. Juan Álvarez, Rosario",
+   "descripcion": "En el hall de la planta baja de la Biblioteca Argentina Dr. Juan Álvarez se encuentra exhibida la muestra “Balcarce 681” para vivir la experiencia de recorrer la historia de una serie de fotografías inéditas tomadas al músico Rodolfo (Fito) Páez por el fotógrafo Alejandro Lamas y publicadas en el n.° 10 de la revista “Risario” en marzo de 1983. Las fotos fueron captadas en su casa, ubicada en esa dirección en Rosario. Con entrada libre y gratuita.\n\nLa muestra se compone de fotografías en blanco y negro de película de rollo captadas por el fotógrafo Alejandro Lamas. En su mayoría fueron…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=A--OleRH",
+   "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/balcarce-681-muestra-de-fotografias-ineditas-tomadas-fito-paez-en-su-casa-de-rosario",
+    "texto": "Entrada libre y gratuita"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "e1h917mw"
+  },
+  {
    "titulo": "EXPERIMENTAL. Museo de Ciencias en Movimiento",
    "inicio": "2026-12-31",
    "fin": "2027-01-28",
@@ -198,6 +198,24 @@
    "genero": "Artes visuales",
    "publico": "Todo público",
    "id": "e19e599x"
+  },
+  {
+   "titulo": "Emergentes 2026 en el CEC",
+   "inicio": "2027-01-01",
+   "fin": "2027-02-28",
+   "lugar": "Centro de Expresiones Contemporáneas (CEC), Rosario",
+   "descripcion": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.\n\n18 proyectos seleccionados a través de la convocatoria nacional intervienen todo el CEC con muestras, fotografía experimental, expresiones digitales y producciones audiovisuales.\n\nSe podrá visitar la muestra de viernes a domingos y feriados de 16 a 20 h, hasta el 28 de febrero del año…",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=eVAU9v9N",
+   "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
+   "entradas": {
+    "gratis": true,
+    "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec",
+    "texto": "Entrada libre y gratuita"
+   },
+   "fuente": "Agenda Municipal de Rosario",
+   "genero": "Artes visuales",
+   "publico": "Todo público",
+   "id": "ex2ttd8"
   },
   {
    "titulo": "Circuitos culturales + 65 años | Edición verano 2027",
@@ -241,7 +259,7 @@
    "fin": "2027-01-30",
    "lugar": "Galpón 11, Rosario",
    "descripcion": "La muestra propone un recorrido fotográfico y audiovisual sobre las visitas y el vínculo de Charly García con la ciudad de Rosario. La misma podrá visitarse los fines de semana y feriados. La propuesta incluye también activaciones especiales, charlas, shows en vivo y djsets junto al río.\n\nRosariGarcía es un homenaje y un viaje de cuatro décadas. El recorrido se compone de registros realizados por fotógrafos profesionales y fotografías caseras nunca vistas, afiches de conciertos y videos filmados en camarines, bares, teatros y estadios de nuestra ciudad. Un registro temporal y geográfico de…",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/CHARLY%20GARCIA%2004%202003%20-%20%20FOTO%20CELINA%20MUTTI%20LOVERA_0.jpg.webp?itok=Mzo_tSdc",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/CHARLY%20GARCIA%2004%202003%20-%20%20FOTO%20CELINA%20MUTTI%20LOVERA_0.jpg.webp?itok=LjutLkWe",
    "url": "https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia",
    "entradas": {
     "gratis": false,
@@ -295,7 +313,7 @@
    "fin": "2027-01-23",
    "lugar": "El Jardín de los Niños, Rosario",
    "descripcion": "El emblemático Parque Independencia cumple años. ¡ Y lo celebra también en El Jardín!.\n\nHabrá encuentros con personajes históricos, postales del recuerdo y picnic nocturno para compartir una cena en familia.\n\nUn fotógrafo, una pareja, un guarda zoo, un retratista, un canillita, un kiosquito de postales, y mucho para compartir entre musiquitas y recuerdos.\n\nEntrada general: $1.000 por persona y menores de 4 años gratis.\n\n¡Bienvenido verano, entre chicos y grandes!\n\nMás información en Instagram y Facebook.",
-   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_verano-jardin2.jpg.webp?itok=fhwUNo9o",
+   "imagen": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_verano-jardin2.jpg.webp?itok=YAMd62XI",
    "url": "https://www.rosario.gob.ar/inicio/125-anos-del-parque-independencia-en-el-jardin-de-los-ninos",
    "entradas": {
     "gratis": false,
